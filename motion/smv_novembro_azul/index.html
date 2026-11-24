@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Outfit"; src: url("assets/Outfit-VF.ttf") format("truetype"); font-weight: 100 900; }
+      @font-face { font-family: "Archivo"; src: url("assets/Archivo-VF.ttf") format("truetype"); font-weight: 100 900; font-stretch: 62% 125%; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; color: #fff; }
+      .clip { position: absolute; inset: 0; }
+      #base { width: 100%; height: 100%; object-fit: cover; }
+      #veu { position: absolute; left: 0; right: 0; top: auto; bottom: 0; height: 900px; pointer-events: none;   /* top:auto anula o inset da .clip */
+              background: linear-gradient(to bottom, rgba(0,8,25,0), rgba(0,8,25,.55)); }
+      .intro { display: flex; align-items: center; justify-content: center; }
+      .intro p { font-family: "Archivo"; font-weight: 900; font-stretch: 72%; font-size: 190px; line-height: 1; letter-spacing: .01em;
+                 max-width: 980px; text-align: center; white-space: nowrap;
+                 text-shadow: 0 6px 30px rgba(0,0,0,.6), 0 0 80px rgba(0,30,80,.6); }
+      .frase { display: flex; align-items: flex-start; justify-content: center; padding-top: 1330px; }
+      .frase p { max-width: 920px; text-align: center; font-family: "Outfit"; font-weight: 800; font-size: 82px; line-height: 1.08;
+                 letter-spacing: -0.01em; text-shadow: 0 3px 10px rgba(0,0,0,.6), 0 0 40px rgba(0,0,0,.45); }
+      .frase .w { display: inline-block; }
+      .az { color: #5DB7FF; }
+      .final { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      .final .rot { font-family: "Outfit"; font-weight: 700; font-size: 36px; color: #5DB7FF; letter-spacing: .32em; margin-bottom: 28px;
+                    text-shadow: 0 2px 12px rgba(0,0,0,.7); }
+      .final .lf { font-family: "Archivo"; font-weight: 900; font-stretch: 72%; font-size: 180px; line-height: .98; text-align: center;
+                   text-shadow: 0 6px 30px rgba(0,0,0,.65); }
+      #logo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 46px; overflow: hidden; }
+      #logo .brilho { position: absolute; left: 50%; top: 42%; width: 900px; height: 900px; margin: -450px 0 0 -450px; border-radius: 50%;
+                       background: radial-gradient(circle, rgba(70,150,255,.35), rgba(70,150,255,0) 65%); }
+      #logo img { position: relative; display: block; }
+      #txt { position: relative; display: flex; flex-direction: column; align-items: center; gap: 22px; }
+      #txt .slogan { font-family: "Outfit"; font-weight: 300; font-size: 44px; letter-spacing: .34em; color: #8DB4F5; margin-right: -.34em; }
+      #logo .reflexo { position: absolute; top: 0; bottom: 0; left: 50%; width: 220px; margin-left: -110px; transform: skewX(-18deg);
+                        background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.18), rgba(255,255,255,0)); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="70.57" data-width="1080" data-height="1920" data-fps="30">
+      <video id="base" class="clip" src="midia/base.mp4" data-start="0" data-duration="70.57" data-has-audio="true"></video>
+      <div id="veu" class="clip" data-start="0" data-duration="64.30"></div>
+            <div id="i0" class="clip intro" data-start="0.35" data-duration="2.05"><p style="font-size:190px">FORÇA.</p></div>
+      <div id="i1" class="clip intro" data-start="2.45" data-duration="2.60"><p style="font-size:190px">CORAGEM.</p></div>
+      <div id="i2" class="clip intro" data-start="5.10" data-duration="1.95"><p style="font-size:175px">SUPERAÇÃO.</p></div>
+      <div id="i3" class="clip intro" data-start="7.10" data-duration="1.85"><p style="font-size:157px">CONSCIÊNCIA.</p></div>
+      <div id="f0" class="clip frase" data-start="9.10" data-duration="3.49"><p><span class="f0 w">Não</span> <span class="f0 w">é</span> <span class="f0 w">só</span> <span class="f0 w">sobre</span> <span class="f0 w az">força física.</span></p></div>
+      <div id="f1" class="clip frase" data-start="12.67" data-duration="3.52"><p><span class="f1 w">É</span> <span class="f1 w">sobre</span> <span class="f1 w">vencer</span> <span class="f1 w az">barreiras.</span></p></div>
+      <div id="f2" class="clip frase" data-start="16.27" data-duration="3.62"><p><span class="f2 w">Romper</span> <span class="f2 w az">preconceitos.</span></p></div>
+      <div id="f3" class="clip frase" data-start="19.97" data-duration="2.88"><p><span class="f3 w">Enfrentar</span> <span class="f3 w">os</span> <span class="f3 w">próprios</span> <span class="f3 w az">limites.</span></p></div>
+      <div id="f4" class="clip frase" data-start="22.93" data-duration="4.19"><p><span class="f4 w">Ter</span> <span class="f4 w">coragem</span> <span class="f4 w">para</span> <span class="f4 w az">mudar.</span></p></div>
+      <div id="f5" class="clip frase" data-start="27.20" data-duration="3.62"><p><span class="f5 w">Experimentar</span> <span class="f5 w">o</span> <span class="f5 w az">novo.</span></p></div>
+      <div id="f6" class="clip frase" data-start="30.90" data-duration="4.02"><p><span class="f6 w">Reconhecer</span> <span class="f6 w">suas</span> <span class="f6 w az">vulnerabilidades.</span></p></div>
+      <div id="f7" class="clip frase" data-start="35.00" data-duration="3.85"><p><span class="f7 w">Entender</span> <span class="f7 w">que</span> <span class="f7 w az">cuidar de si</span> <span class="f7 w">também</span> <span class="f7 w">é</span> <span class="f7 w">ser</span> <span class="f7 w">forte.</span></p></div>
+      <div id="f8" class="clip frase" data-start="38.93" data-duration="3.16"><p><span class="f8 w">Quebrar</span> <span class="f8 w">o</span> <span class="f8 w az">silêncio.</span></p></div>
+      <div id="f9" class="clip frase" data-start="42.17" data-duration="3.35"><p><span class="f9 w">Buscar</span> <span class="f9 w az">conhecimento.</span></p></div>
+      <div id="f10" class="clip frase" data-start="45.60" data-duration="3.10"><p><span class="f10 w">Priorizar</span> <span class="f10 w">a</span> <span class="f10 w">própria</span> <span class="f10 w az">saúde.</span></p></div>
+      <div id="fin" class="clip final" data-start="48.93" data-duration="15.17"><p class="rot">NOVEMBRO AZUL</p><p id="l0" class="lf" style="font-size:180px">SER FORTE</p><p id="l1" class="lf" style="font-size:180px">TAMBÉM É</p><p id="l2" class="lf az" style="font-size:180px">SE CUIDAR.</p></div>
+      <div id="logo" class="clip" data-start="64.30" data-duration="6.27" style="background:#0b1c3a">
+  <div class="brilho"></div>
+  <img id="simb" src="assets/logo_simbolo.png" style="width:520px">
+  <div id="txt"><img src="assets/logo_nome.png" style="width:704px"><p class="slogan">SUA MELHOR VERSÃO</p></div>
+  <div class="reflexo"></div>
+</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+            tl.fromTo("#i0 p", {opacity: 0, scale: 1.35, filter: "blur(18px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "power3.out"}, 0.35);
+      tl.to("#i0 p", {scale: 1.06, duration: 1.75, ease: "none"}, 0.63);
+      tl.to("#i0 p", {opacity: 0, filter: "blur(10px)", duration: 0.12}, 2.28);
+      tl.fromTo("#i1 p", {opacity: 0, scale: 1.35, filter: "blur(18px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "power3.out"}, 2.45);
+      tl.to("#i1 p", {scale: 1.06, duration: 2.30, ease: "none"}, 2.73);
+      tl.to("#i1 p", {opacity: 0, filter: "blur(10px)", duration: 0.12}, 4.93);
+      tl.fromTo("#i2 p", {opacity: 0, scale: 1.35, filter: "blur(18px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "power3.out"}, 5.10);
+      tl.to("#i2 p", {scale: 1.06, duration: 1.65, ease: "none"}, 5.38);
+      tl.to("#i2 p", {opacity: 0, filter: "blur(10px)", duration: 0.12}, 6.93);
+      tl.fromTo("#i3 p", {opacity: 0, scale: 1.35, filter: "blur(18px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "power3.out"}, 7.10);
+      tl.to("#i3 p", {scale: 1.06, duration: 1.55, ease: "none"}, 7.38);
+      tl.to("#i3 p", {opacity: 0, filter: "blur(10px)", duration: 0.12}, 8.83);
+      tl.fromTo(".f0.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 9.10);
+      tl.fromTo(".f0.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 9.55);
+      tl.to("#f0 p", {opacity: 0, y: -14, duration: 0.18}, 12.41);
+      tl.fromTo(".f1.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 12.67);
+      tl.fromTo(".f1.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 13.12);
+      tl.to("#f1 p", {opacity: 0, y: -14, duration: 0.18}, 16.01);
+      tl.fromTo(".f2.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 16.27);
+      tl.fromTo(".f2.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 16.72);
+      tl.to("#f2 p", {opacity: 0, y: -14, duration: 0.18}, 19.71);
+      tl.fromTo(".f3.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 19.97);
+      tl.fromTo(".f3.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 20.42);
+      tl.to("#f3 p", {opacity: 0, y: -14, duration: 0.18}, 22.67);
+      tl.fromTo(".f4.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 22.93);
+      tl.fromTo(".f4.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 23.38);
+      tl.to("#f4 p", {opacity: 0, y: -14, duration: 0.18}, 26.94);
+      tl.fromTo(".f5.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 27.20);
+      tl.fromTo(".f5.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 27.65);
+      tl.to("#f5 p", {opacity: 0, y: -14, duration: 0.18}, 30.64);
+      tl.fromTo(".f6.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 30.90);
+      tl.fromTo(".f6.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 31.35);
+      tl.to("#f6 p", {opacity: 0, y: -14, duration: 0.18}, 34.74);
+      tl.fromTo(".f7.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 35.00);
+      tl.fromTo(".f7.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 35.45);
+      tl.to("#f7 p", {opacity: 0, y: -14, duration: 0.18}, 38.67);
+      tl.fromTo(".f8.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 38.93);
+      tl.fromTo(".f8.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 39.38);
+      tl.to("#f8 p", {opacity: 0, y: -14, duration: 0.18}, 41.91);
+      tl.fromTo(".f9.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 42.17);
+      tl.fromTo(".f9.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 42.62);
+      tl.to("#f9 p", {opacity: 0, y: -14, duration: 0.18}, 45.34);
+      tl.fromTo(".f10.w", {opacity: 0, y: 26, filter: "blur(12px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, stagger: 0.06, ease: "power2.out"}, 45.60);
+      tl.fromTo(".f10.az", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 28px rgba(93,183,255,.95)", duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 46.05);
+      tl.to("#f10 p", {opacity: 0, y: -14, duration: 0.18}, 48.52);
+      tl.fromTo("#fin .rot", {opacity: 0, y: 18, scale: 1.08}, {opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "power2.out"}, 48.93);
+      tl.fromTo("#l0", {opacity: 0, scale: 1.4, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out"}, 48.93);
+      tl.fromTo("#l1", {opacity: 0, scale: 1.4, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out"}, 52.17);
+      tl.fromTo("#l2", {opacity: 0, scale: 1.4, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out"}, 57.40);
+      tl.fromTo("#l2", {textShadow: "0 0 0px rgba(93,183,255,0)"}, {textShadow: "0 0 60px rgba(93,183,255,.9)", duration: 0.5, yoyo: true, repeat: 1}, 57.70);
+      tl.to("#fin", {opacity: 0, duration: 0.25}, 63.85);
+      tl.fromTo("#logo", {opacity: 0}, {opacity: 1, duration: 0.35}, 64.30);
+      tl.fromTo("#simb", {opacity: 0, scale: 0.6, rotation: -12, filter: "blur(14px)"}, {opacity: 1, scale: 1, rotation: 0, filter: "blur(0px)", duration: 0.7, ease: "back.out(1.6)"}, 64.50);
+      tl.fromTo("#logo .brilho", {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.9, ease: "power2.out"}, 64.60);
+      tl.fromTo("#txt", {opacity: 0, y: 50, clipPath: "inset(0 0 100% 0)"}, {opacity: 1, y: 0, clipPath: "inset(0 0 0% 0)", duration: 0.6, ease: "power3.out"}, 65.15);
+      tl.fromTo("#logo .reflexo", {x: -900}, {x: 900, duration: 0.9, ease: "power2.inOut"}, 66.00);
+      tl.to("#simb", {y: -8, duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut"}, 65.30);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

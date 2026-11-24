@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "historyId": "5a689df7-b408-4923-9876-85387282d431",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/Archivo-VF.ttf": {
+      "hash": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\0e\\0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+    },
+    "assets/Outfit-VF.ttf": {
+      "hash": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\fc\\fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "5a22c679acb0413248807a337b02657b7adefee195b6003b9854c95752335191",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\5a\\5a22c679acb0413248807a337b02657b7adefee195b6003b9854c95752335191"
+    },
+    "meta.json": {
+      "hash": "fafa0fd9a2d2b82e06a5ce1f25223d195ea0ce5c1c540d5782e9fe65cdd4712c",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\fa\\fafa0fd9a2d2b82e06a5ce1f25223d195ea0ce5c1c540d5782e9fe65cdd4712c"
+    },
+    "package.json": {
+      "hash": "33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\33\\33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525"
+    },
+    "midia/base_v2.mp4": {
+      "hash": "a0ea37d079210cf2b52face99acdf760b71f8b3ce02e86a663191c25beee3eaa",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\5a689df7-b408-4923-9876-85387282d431\\blobs\\a0\\a0ea37d079210cf2b52face99acdf760b71f8b3ce02e86a663191c25beee3eaa"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "6ab1a81f-c5e8-405e-b012-9946906567d6",
+      "completedAt": 1795437463847,
+      "output": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\BIA\\cortes\\bia02_crise_de_birra.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

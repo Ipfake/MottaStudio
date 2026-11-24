@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Outfit"; src: url("assets/Outfit-VF.ttf") format("truetype"); font-weight: 100 900; }
+      @font-face { font-family: "FrauncesIt"; src: url("assets/Fraunces-Italic-VF.ttf") format("truetype"); font-weight: 100 900; font-style: italic; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; color: #fff; }
+      .clip { position: absolute; inset: 0; }
+      #base { width: 100%; height: 100%; object-fit: cover; }
+      .leg { display: flex; align-items: flex-start; justify-content: center; padding-top: 1010px; }
+      .leg p { max-width: 900px; text-align: center; font-family: "Outfit"; font-weight: 600; font-size: 62px; line-height: 1.05;
+               letter-spacing: -0.01em; text-shadow: 0 2px 6px rgba(0,0,0,.55), 0 4px 26px rgba(0,0,0,.6), 0 0 60px rgba(0,0,0,.35); }
+      .leg.emph { padding-top: 985px; }
+      .leg.emph p { font-family: "FrauncesIt"; font-style: italic; font-weight: 600; font-size: 118px; letter-spacing: -0.015em;
+                    font-variation-settings: "opsz" 144, "SOFT" 50; }
+      #gancho .sombra-baixo { position: absolute; left: 0; right: 0; bottom: 0; height: 900px;
+                               background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,.42)); }
+      #gancho h1 { position: absolute; left: 70px; right: 70px; top: 1250px; text-align: left; font-weight: normal; }
+      #gancho span { display: block; }
+      .g-tx { font-family: "Outfit"; font-weight: 700; font-size: 78px; line-height: 1.02; letter-spacing: -0.015em; text-shadow: 0 3px 20px rgba(0,0,0,.45); }
+      .g-it { font-family: "FrauncesIt"; font-style: italic; font-weight: 600; font-size: 150px; line-height: 0.98; color: #fff;
+               font-variation-settings: "opsz" 144, "SOFT" 50; text-shadow: 0 3px 24px rgba(0,0,0,.45); }
+      #fim .veu { position: absolute; inset: 0; background: rgba(242,239,234,.62); backdrop-filter: blur(22px); }
+      #fim .cartao { position: absolute; left: 130px; right: 130px; top: 620px; background: #fff; border-radius: 44px; padding: 64px 56px 56px;
+                      display: flex; flex-direction: column; align-items: center; box-shadow: 0 24px 70px rgba(11,31,58,.22); }
+      #fim img { width: 170px; height: 170px; margin-bottom: 26px; }
+      #fim .nome { font-family: "Outfit"; font-weight: 700; font-size: 50px; color: #0B1F3A; }
+      #fim .arroba { font-family: "Outfit"; font-weight: 400; font-size: 34px; color: #5A6476; margin-top: 8px; }
+      #fim .botao { margin-top: 40px; padding: 18px 90px; border-radius: 999px; background: #1E4D8C; color: #fff;
+                     font-family: "Outfit"; font-weight: 600; font-size: 36px; }
+      #fim .yt { margin-top: 30px; font-family: "Outfit"; font-weight: 500; font-size: 28px; color: #5A6476; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="57.66" data-width="1080" data-height="1920" data-fps="30">
+      <video id="base" class="clip" src="midia/base.mp4" data-start="0" data-duration="57.66" data-has-audio="true"></video>
+            <div id="l0" class="clip leg" data-start="0.00" data-duration="0.69"><p>Nós precisamos ser</p></div>
+      <div id="l1" class="clip leg emph" data-start="0.69" data-duration="0.69"><p>corajosos</p></div>
+      <div id="l2" class="clip leg" data-start="1.38" data-duration="0.43"><p>e falar</p></div>
+      <div id="l3" class="clip leg" data-start="1.81" data-duration="0.39"><p>Senhor</p></div>
+      <div id="l4" class="clip leg" data-start="2.21" data-duration="0.67"><p>vem sobre nós</p></div>
+      <div id="l5" class="clip leg" data-start="2.88" data-duration="0.73"><p>Às vezes a</p></div>
+      <div id="l6" class="clip leg" data-start="3.61" data-duration="1.74"><p>gente ora</p></div>
+      <div id="l7" class="clip leg" data-start="5.36" data-duration="0.24"><p>né?</p></div>
+      <div id="l8" class="clip leg" data-start="5.59" data-duration="0.39"><p>Senhor</p></div>
+      <div id="l9" class="clip leg" data-start="5.99" data-duration="1.54"><p>vem nesse lugar</p></div>
+      <div id="l10" class="clip leg" data-start="7.52" data-duration="0.50"><p>A gente até</p></div>
+      <div id="l11" class="clip leg" data-start="8.03" data-duration="0.26"><p>canta</p></div>
+      <div id="l12" class="clip leg" data-start="8.29" data-duration="1.54"><p>vem nesse lugar</p></div>
+      <div id="l13" class="clip leg" data-start="9.82" data-duration="0.20"><p>Mas</p></div>
+      <div id="l14" class="clip leg" data-start="10.03" data-duration="0.26"><p>irmão</p></div>
+      <div id="l15" class="clip leg" data-start="10.29" data-duration="0.94"><p>já parou para</p></div>
+      <div id="l16" class="clip leg" data-start="11.23" data-duration="0.52"><p>pensar que quando</p></div>
+      <div id="l17" class="clip leg" data-start="11.75" data-duration="1.13"><p>nós cantamos vem</p></div>
+      <div id="l18" class="clip leg" data-start="12.88" data-duration="1.07"><p>nesse lugar</p></div>
+      <div id="l19" class="clip leg" data-start="13.95" data-duration="0.56"><p>e ele resolve</p></div>
+      <div id="l20" class="clip leg" data-start="14.51" data-duration="1.16"><p>vir</p></div>
+      <div id="l21" class="clip leg" data-start="15.84" data-duration="0.47"><p>ele vai tirar</p></div>
+      <div id="l22" class="clip leg" data-start="16.31" data-duration="0.28"><p>de você aquilo</p></div>
+      <div id="l23" class="clip leg" data-start="16.59" data-duration="0.26"><p>que você mais</p></div>
+      <div id="l24" class="clip leg emph" data-start="16.85" data-duration="0.17"><p>gosta</p></div>
+      <div id="l25" class="clip leg" data-start="17.02" data-duration="1.60"><p>às vezes</p></div>
+      <div id="l26" class="clip leg" data-start="22.17" data-duration="0.75"><p>Você já reparou?</p></div>
+      <div id="l27" class="clip leg" data-start="22.91" data-duration="1.02"><p>Quando você canta</p></div>
+      <div id="l28" class="clip leg" data-start="23.94" data-duration="0.67"><p>ao Senhor</p></div>
+      <div id="l29" class="clip leg" data-start="24.60" data-duration="0.39"><p>Senhor</p></div>
+      <div id="l30" class="clip leg" data-start="24.99" data-duration="0.74"><p>vem nesse lugar</p></div>
+      <div id="l31" class="clip leg" data-start="25.74" data-duration="1.09"><p>enche esse lugar</p></div>
+      <div id="l32" class="clip leg" data-start="26.83" data-duration="0.39"><p>e ele vem</p></div>
+      <div id="l33" class="clip leg" data-start="27.22" data-duration="1.33"><p>e enche esse</p></div>
+      <div id="l34" class="clip leg" data-start="28.55" data-duration="0.35"><p>lugar</p></div>
+      <div id="l35" class="clip leg" data-start="28.90" data-duration="0.74"><p>vai ser necessário</p></div>
+      <div id="l36" class="clip leg" data-start="29.64" data-duration="0.27"><p>ele</p></div>
+      <div id="l37" class="clip leg" data-start="29.92" data-duration="0.59"><p>com a tenaz</p></div>
+      <div id="l38" class="clip leg" data-start="30.51" data-duration="0.46"><p>tocar na sua</p></div>
+      <div id="l39" class="clip leg" data-start="30.96" data-duration="1.65"><p>boca para</p></div>
+      <div id="l40" class="clip leg emph" data-start="32.62" data-duration="0.32"><p>purificar</p></div>
+      <div id="l41" class="clip leg" data-start="32.94" data-duration="0.39"><p>você do seu</p></div>
+      <div id="l42" class="clip leg" data-start="33.33" data-duration="1.16"><p>pecado</p></div>
+      <div id="l43" class="clip leg" data-start="34.50" data-duration="0.52"><p>me purificar do</p></div>
+      <div id="l44" class="clip leg" data-start="35.01" data-duration="1.29"><p>meu pecado</p></div>
+      <div id="l45" class="clip leg" data-start="36.86" data-duration="0.30"><p>Então</p></div>
+      <div id="l46" class="clip leg" data-start="37.16" data-duration="0.89"><p>nós precisamos entender</p></div>
+      <div id="l47" class="clip leg" data-start="38.04" data-duration="0.67"><p>irmãos</p></div>
+      <div id="l48" class="clip leg" data-start="38.71" data-duration="0.43"><p>com quem nós</p></div>
+      <div id="l49" class="clip leg" data-start="39.14" data-duration="1.42"><p>estamos lidando</p></div>
+      <div id="l50" class="clip leg" data-start="41.61" data-duration="0.62"><p>Esse Deus é</p></div>
+      <div id="l51" class="clip leg emph" data-start="42.23" data-duration="1.16"><p>santo</p></div>
+      <div id="l52" class="clip leg" data-start="43.43" data-duration="0.92"><p>e ele precisa</p></div>
+      <div id="l53" class="clip leg" data-start="44.35" data-duration="1.16"><p>de um templo</p></div>
+      <div id="l54" class="clip leg emph" data-start="45.51" data-duration="0.86"><p>santo</p></div>
+      <div id="l55" class="clip leg" data-start="46.36" data-duration="0.85"><p>E esse templo</p></div>
+      <div id="l56" class="clip leg" data-start="47.22" data-duration="1.15"><p>que somos nós</p></div>
+      <div id="l57" class="clip leg" data-start="48.37" data-duration="0.79"><p>precisa passar por</p></div>
+      <div id="l58" class="clip leg" data-start="49.16" data-duration="1.02"><p>uma reforma todos</p></div>
+      <div id="l59" class="clip leg" data-start="50.18" data-duration="1.47"><p>os dias para</p></div>
+      <div id="l60" class="clip leg" data-start="52.01" data-duration="0.57"><p>que o Espírito</p></div>
+      <div id="l61" class="clip leg" data-start="52.59" data-duration="0.53"><p>que habita em</p></div>
+      <div id="l62" class="clip leg" data-start="53.12" data-duration="0.92"><p>nós se sinta</p></div>
+      <div id="l63" class="clip leg emph" data-start="54.04" data-duration="0.82"><p>confortável</p></div>
+      <div id="gancho" class="clip" data-start="0" data-duration="3.0"><div class="sombra-baixo"></div><h1><span class="g-tx">Quando você canta</span><span class="g-it">vem nesse</span><span class="g-it">lugar</span></h1></div>
+      <div id="fim" class="clip" data-start="54.86" data-duration="2.80">
+  <div class="veu"></div>
+  <div class="cartao">
+    <img src="assets/logo_azul.png" alt="">
+    <p class="nome">Igreja Livres em Cristo</p>
+    <p class="arroba">@igrejalivres_em_cristo</p>
+    <p class="botao">Seguir</p>
+    <p class="yt">Ministração completa no YouTube</p>
+  </div>
+</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+            tl.fromTo("#l0 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 0.00);
+      tl.fromTo("#l1 p", {opacity: 0, scale: 1.18, y: 10}, {opacity: 1, scale: 1, y: 0, duration: 0.2, ease: "power3.out"}, 0.69);
+      tl.fromTo("#l2 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 1.38);
+      tl.fromTo("#l3 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 1.81);
+      tl.fromTo("#l4 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 2.21);
+      tl.fromTo("#l5 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 2.88);
+      tl.fromTo("#l6 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 3.61);
+      tl.fromTo("#l7 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 5.36);
+      tl.fromTo("#l8 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 5.59);
+      tl.fromTo("#l9 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 5.99);
+      tl.fromTo("#l10 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 7.52);
+      tl.fromTo("#l11 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 8.03);
+      tl.fromTo("#l12 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 8.29);
+      tl.fromTo("#l13 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 9.82);
+      tl.fromTo("#l14 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 10.03);
+      tl.fromTo("#l15 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 10.29);
+      tl.fromTo("#l16 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 11.23);
+      tl.fromTo("#l17 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 11.75);
+      tl.fromTo("#l18 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 12.88);
+      tl.fromTo("#l19 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 13.95);
+      tl.fromTo("#l20 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 14.51);
+      tl.fromTo("#l21 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 15.84);
+      tl.fromTo("#l22 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 16.31);
+      tl.fromTo("#l23 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 16.59);
+      tl.fromTo("#l24 p", {opacity: 0, scale: 1.18, y: 10}, {opacity: 1, scale: 1, y: 0, duration: 0.2, ease: "power3.out"}, 16.85);
+      tl.fromTo("#l25 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 17.02);
+      tl.fromTo("#l26 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 22.17);
+      tl.fromTo("#l27 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 22.91);
+      tl.fromTo("#l28 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 23.94);
+      tl.fromTo("#l29 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 24.60);
+      tl.fromTo("#l30 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 24.99);
+      tl.fromTo("#l31 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 25.74);
+      tl.fromTo("#l32 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 26.83);
+      tl.fromTo("#l33 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 27.22);
+      tl.fromTo("#l34 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 28.55);
+      tl.fromTo("#l35 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 28.90);
+      tl.fromTo("#l36 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 29.64);
+      tl.fromTo("#l37 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 29.92);
+      tl.fromTo("#l38 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 30.51);
+      tl.fromTo("#l39 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 30.96);
+      tl.fromTo("#l40 p", {opacity: 0, scale: 1.18, y: 10}, {opacity: 1, scale: 1, y: 0, duration: 0.2, ease: "power3.out"}, 32.62);
+      tl.fromTo("#l41 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 32.94);
+      tl.fromTo("#l42 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 33.33);
+      tl.fromTo("#l43 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 34.50);
+      tl.fromTo("#l44 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 35.01);
+      tl.fromTo("#l45 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 36.86);
+      tl.fromTo("#l46 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 37.16);
+      tl.fromTo("#l47 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 38.04);
+      tl.fromTo("#l48 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 38.71);
+      tl.fromTo("#l49 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 39.14);
+      tl.fromTo("#l50 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 41.61);
+      tl.fromTo("#l51 p", {opacity: 0, scale: 1.18, y: 10}, {opacity: 1, scale: 1, y: 0, duration: 0.2, ease: "power3.out"}, 42.23);
+      tl.fromTo("#l52 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 43.43);
+      tl.fromTo("#l53 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 44.35);
+      tl.fromTo("#l54 p", {opacity: 0, scale: 1.18, y: 10}, {opacity: 1, scale: 1, y: 0, duration: 0.2, ease: "power3.out"}, 45.51);
+      tl.fromTo("#l55 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 46.36);
+      tl.fromTo("#l56 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 47.22);
+      tl.fromTo("#l57 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 48.37);
+      tl.fromTo("#l58 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 49.16);
+      tl.fromTo("#l59 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 50.18);
+      tl.fromTo("#l60 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 52.01);
+      tl.fromTo("#l61 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 52.59);
+      tl.fromTo("#l62 p", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.12, ease: "power2.out"}, 53.12);
+      tl.fromTo("#l63 p", {opacity: 0, scale: 1.18, y: 10}, {opacity: 1, scale: 1, y: 0, duration: 0.2, ease: "power3.out"}, 54.04);
+      tl.fromTo("#gancho span:nth-child(1)", {opacity: 0, y: 26}, {opacity: 1, y: 0, duration: 0.35, ease: "power3.out"}, 0.10);
+      tl.fromTo("#gancho span:nth-child(2)", {opacity: 0, y: 26}, {opacity: 1, y: 0, duration: 0.35, ease: "power3.out"}, 0.28);
+      tl.fromTo("#gancho span:nth-child(3)", {opacity: 0, y: 26}, {opacity: 1, y: 0, duration: 0.35, ease: "power3.out"}, 0.46);
+      tl.to("#gancho", {opacity: 0, duration: 0.25}, 2.73);
+      tl.fromTo("#fim .veu", {opacity: 0}, {opacity: 1, duration: 0.35}, 54.86);
+      tl.fromTo("#fim .cartao", {opacity: 0, y: 70, scale: 0.96}, {opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "power3.out"}, 54.96);
+      tl.fromTo("#fim .botao", {scale: 1}, {scale: 1.08, duration: 0.25, yoyo: true, repeat: 1, ease: "power1.inOut"}, 55.96);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

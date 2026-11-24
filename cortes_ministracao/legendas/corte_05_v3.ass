@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Legenda,Segoe UI,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,5,3,2,80,80,430,1
+Style: Titulo,Segoe UI,70,&H004EC1F2&,&H004EC1F2&,&H00000000,&H80000000,-1,0,0,0,100,100,3,0,1,5,3,8,80,80,230,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.20,0:00:03.00,Titulo,,0,0,0,,{\fad(300,400)}ESTÁ CONSUMADO!
+Dialogue: 0,0:00:00.00,0:00:03.22,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}É POR ISSO QUE NOS
+Dialogue: 0,0:00:03.22,0:00:09.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}ÚLTIMOS SUSPIROS DE JESUS NA CRUZ,
+Dialogue: 0,0:00:09.30,0:00:18.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}A PALAVRA DELE FOI ESTÁ {\c&H004EC1F2&}CONSUMADO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.30,0:00:23.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}O PLANO ESTÁ CONCRETIZADO.
+Dialogue: 0,0:00:23.30,0:00:26.08,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}O PLANO DE {\c&H004EC1F2&}REDENÇÃO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.08,0:00:28.87,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}DEUS PAI, O PLANO DE
+Dialogue: 0,0:00:28.87,0:00:34.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H004EC1F2&}REDENÇÃO{\c&HFFFFFF&} ESTÁ COMPLETO, ESTÁ {\c&H004EC1F2&}CONSUMADO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.30,0:00:37.24,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}A CRUZ ESTAVA NO CENTRO
+Dialogue: 0,0:00:37.24,0:00:40.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}DO PLANO ETERNO DE DEUS.
+Dialogue: 0,0:00:40.30,0:00:43.09,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}O {\c&H004EC1F2&}CALVÁRIO{\c&HFFFFFF&} NÃO FOI UMA
+Dialogue: 0,0:00:43.09,0:00:46.76,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}TENTATIVA DE DEUS RESOLVER UM
+Dialogue: 0,0:00:46.76,0:00:49.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}PROBLEMA INESPERADO,
+Dialogue: 0,0:00:49.30,0:00:53.22,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}MAS FOI A MANIFESTAÇÃO DO
+Dialogue: 0,0:00:53.22,0:00:57.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}SEU PROPÓSITO DE {\c&H004EC1F2&}SALVAÇÃO.{\c&HFFFFFF&}

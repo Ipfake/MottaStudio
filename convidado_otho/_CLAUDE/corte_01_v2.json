@@ -1,0 +1,143 @@
+{
+ "id": "corte_01",
+ "titulo": "Você é herdeiro de Deus",
+ "video": "convidado_otho/1- UMA HERANÇA MELHOR _ Otho Rodegheri.mp4",
+ "ini": 7747.5,
+ "fim": 7824.3,
+ "extra": 2.8,
+ "planos": [
+  [
+   0.0,
+   0.49
+  ],
+  [
+   29.0,
+   0.44
+  ],
+  [
+   42.2,
+   0.4
+  ],
+  [
+   47.8,
+   0.44
+  ],
+  [
+   74.7,
+   0.5
+  ]
+ ],
+ "abertura": [
+  [
+   "Você acha que",
+   "Deus te deve",
+   "*alguma coisa?"
+  ]
+ ],
+ "titulos": [
+  "escolhido",
+  "chamado por Deus",
+  "nova criatura",
+  "templo do Espírito Santo",
+  "abençoado",
+  "vitorioso",
+  "livre",
+  "fortalecido",
+  "herdeiro de Deus",
+  "mais que vencedor"
+ ],
+ "destaque": [
+  "Cristo",
+  "suficiente",
+  "identidade"
+ ],
+ "linhas": [
+  [
+   7747.5,
+   "Você acha que Deus te deve alguma coisa?"
+  ],
+  [
+   7749.4,
+   "Deus deu seu filho. Ah, eu amo aquela canção. Ah, Cristo, a beleza do Pai."
+  ],
+  [
+   7756.4,
+   "Se Deus só te desse Cristo, é o suficiente. Mas você às vezes perdeu sua identidade."
+  ],
+  [
+   7764.4,
+   "Vamos fazer o seguinte, eu vou falar para você quem você é."
+  ],
+  [
+   7770.4,
+   "Levante sua mão pra frente assim. As duas. Às vezes você esqueceu quem você é, você tá pedindo a Deus, você fala: Deus, você me deve."
+  ],
+  [
+   7779.4,
+   "Eu vou te falar quem você é. Estende as mãos."
+  ],
+  [
+   7784.4,
+   "Primeira Tessalonicenses 1:4, você é escolhido."
+  ],
+  [
+   7788.4,
+   "Segunda Timóteo 1:9, você é chamado por Deus. Segunda Coríntios 5:17, você é nova criatura. Primeira Coríntios 6:19,"
+  ],
+  [
+   7797.4,
+   "você é templo do Espírito Santo. Gálatas 3:9, você é abençoado. Apocalipse 12:11,"
+  ],
+  [
+   7804.4,
+   "você é vitorioso. João 8:32, você é livre."
+  ],
+  [
+   7808.4,
+   "Efésios 6:10, você é fortalecido todos os dias. Ô meu Deus, Romanos 8:17,"
+  ],
+  [
+   7816.4,
+   "você é herdeiro de Deus. E Romanos 8:37, você é mais que vencedor."
+  ]
+ ],
+ "musica": {
+  "arquivo": "convidado_otho/Cristo + Tudo É Teu (Ao Vivo) - fhop music & Paulo e Rebeca & Hamilton Rabelo - Fhop Music.mp3",
+  "ini": 26.9,
+  "dif_db": 13,
+  "obs": "banda cheia entra em 66,8 s da faixa = 1º 'você é escolhido' (39,9 s do corte)"
+ },
+ "broll": [
+  [
+   5.4,
+   8.6,
+   1038.0,
+   0.37
+  ],
+  [
+   13.2,
+   16.4,
+   1235.0,
+   0.32
+  ],
+  [
+   25.2,
+   28.6,
+   3715.0,
+   0.42
+  ],
+  [
+   52.0,
+   55.2,
+   3739.5,
+   0.55
+  ],
+  [
+   63.4,
+   66.4,
+   1500.5,
+   0.33
+  ]
+ ],
+ "obs_broll": "só congregação/adoração (sem boca cantando: a música é de estúdio, não sincroniza): 17:18 irmão braço erguido, 20:35 irmã mão no peito, 61:55 mãos levantadas, 62:19 irmãos mãos erguidas, 25:00 irmão mão no peito"
+}

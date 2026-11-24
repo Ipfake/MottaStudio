@@ -1,0 +1,61 @@
+[
+ {"id": "corte_01", "ini": 359.25, "fim": 419.85,
+  "gancho": ["Deus continua", "*no controle*"],
+  "destaque": ["controle", "destino", "caminho", "mãos", "difícil"],
+  "linhas": [
+   [359.25, "Então, em nome de Jesus, entenda, preste atenção nessa frase. O fato de você não compreender o"],
+   [365.0, "caminho não significa que Deus tenha perdido o controle do destino. O fato de você não compreender o caminho não"],
+   [372.0, "significa que Deus tenha perdido o controle do destino. Deus continua no controle."],
+   [378.0, "Pastor, mas tá difícil demais. Deus continua no controle."],
+   [382.0, "Eu sei que às vezes parece que não, você não vai suportar, parece que a gente não vai aguentar, parece que não vai, Deus, eu não sei se eu aguento mais um pouco."],
+   [390.0, "E aí Deus continua no controle."],
+   [395.0, "Quando parece que as coisas estão melhorando, de repente parece que piora tudo de novo, fica pior do que antes. Você fala: Meu Deus, por que,"],
+   [402.0, "Senhor? Parecia que agora ia tudo dar certo. E aí Deus fala: Mas eu continuo no controle. Eu continuo no controle."],
+   [411.0, "Eu continuo no controle. Ele continua no controle da sua vida. Ele continua no controle da sua história. Ele continua no controle dessa fase que você tá vivendo. O controle está nas mãos dele."]
+  ]},
+ {"id": "corte_02", "ini": 445.85, "fim": 491.65,
+  "gancho": ["A fé exige", "que você", "*confie*"],
+  "destaque": ["fé", "compreenda", "confie", "promessa", "Jesus", "confia", "prometeu"],
+  "linhas": [
+   [445.85, "Presta atenção nessa frase, guarda ela no seu coração. A fé não exige que você compreenda como Deus fará. A fé exige que você confie naquele que prometeu."],
+   [458.0, "A fé não exige que você compreenda como Deus vai fazer o que ele tem que fazer."],
+   [463.0, "A fé, a verdadeira fé, ela exige que você confie naquele que fez a promessa."],
+   [470.0, "Em quem a sua fé tá firmada?"],
+   [473.0, "Em quem a sua fé tá fundamentada? Quem é o autor e consumador da sua fé? Não pode só sair da nossa boca, que é Jesus. Não"],
+   [480.0, "pode só reverberar na nossa mente. Jesus é o autor e consumador da minha fé. Nós precisamos agir como quem crê naquele que é o autor e consumador da nossa fé."],
+   [490.0, "Nós precisamos agir como quem confia."]
+  ]},
+ {"id": "corte_03", "ini": 512.0, "fim": 541.5,
+  "gancho": ["A dificuldade faz parte", "do caminho da", "*obediência*"],
+  "destaque": ["dificuldade", "errada", "obediência", "promessa"],
+  "linhas": [
+   [512.0, "Confie naquele que fez a promessa. Presta atenção nessa frase. Nem todo, nem toda dificuldade"],
+   [518.0, "depois de uma decisão é sinal de que você tomou a decisão errada. Eu não sei porque Deus mandou eu falar isso. Presta"],
+   [525.0, "atenção. Nem toda dificuldade depois de uma decisão é sinal de que você tomou uma decisão errada. Às vezes a"],
+   [533.0, "dificuldade faz parte do caminho da obediência."],
+   [538.0, "Às vezes a dificuldade faz parte do caminho da obediência."]
+  ]},
+ {"id": "corte_04", "ini": 904.3, "fim": 948.7,
+  "gancho": ["O Deus de José", "também é o", "*meu Deus*"],
+  "destaque": ["José", "prisão", "cárcere", "esquecer", "esqueceu", "plano", "confiar", "Bíblia"],
+  "linhas": [
+   [904.3, "Todo crente que lê as escrituras olha pra palavra de Deus e reconhece uma"],
+   [911.0, "verdade que hoje eu acredito que você vai dar glória a Deus depois de reconhecer essa verdade junto comigo."],
+   [917.0, "Todo crente olha pra Bíblia e reconhece: O Deus de José também é o meu Deus. O Deus de José também é o meu Deus. O Deus"],
+   [926.0, "de José também é o meu Deus. Ele não esqueceu de José na prisão. Ele não vai esquecer de você nessa crise. Ele não"],
+   [933.0, "esqueceu de José no cárcere. Ele não se esqueceu do plano dele para você. Quem entende isso libere um som de glória."],
+   [942.0, "Deus tem um plano. Você só precisa confiar."]
+  ]},
+ {"id": "corte_05", "ini": 954.2, "fim": 1009.25,
+  "gancho": ["Fé não é", "ausência de", "*perguntas*"],
+  "destaque": ["perguntas", "decisão", "resposta", "plano", "confiando", "cura"],
+  "linhas": [
+   [954.2, "A fé, presta atenção nessa frase. A fé não é ausência de perguntas."],
+   [961.0, "Fé não é ausência de perguntas. É a decisão de continuar confiando em Deus, mesmo quando ainda não temos uma resposta."],
+   [971.0, "Fé não é ausência de perguntas, é a decisão. A fé é a decisão de continuar confiando em Deus, mesmo quando ainda"],
+   [980.0, "não temos uma resposta. Deus, eu não sei como isso vai se resolver."],
+   [984.0, "Eu não sei quando a cura vai chegar. Eu não sei quando a minha situação vai mudar. Eu não sei quando meu filho vai se converter. Eu não sei quando o meu"],
+   [993.0, "pai vai voltar para a tua presença. Eu não sei quando. Eu não sei quando. Eu não sei quando essa crise financeira vai acabar. Eu não sei quando esse problema que eu tô vivendo vai acabar."],
+   [1003.0, "Eu não sei quando. Mas eu sei de uma coisa. O Senhor ainda tem um plano para minha vida."]
+  ]}
+]

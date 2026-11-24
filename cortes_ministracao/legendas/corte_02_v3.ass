@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Legenda,Segoe UI,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,5,3,2,80,80,430,1
+Style: Titulo,Segoe UI,70,&H004EC1F2&,&H004EC1F2&,&H00000000,&H80000000,-1,0,0,0,100,100,3,0,1,5,3,8,80,80,230,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.20,0:00:03.00,Titulo,,0,0,0,,{\fad(300,400)}O TUDO QUE O PAI NOS DEU
+Dialogue: 0,0:00:00.00,0:00:01.49,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}QUANDO ESTAMOS CEANDO,
+Dialogue: 0,0:00:01.49,0:00:04.26,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}ESTAMOS SENDO FORTALECIDOS PELA CONVICÇÃO
+Dialogue: 0,0:00:04.26,0:00:05.68,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}DO CUIDADO DE UM DEUS
+Dialogue: 0,0:00:05.68,0:00:07.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}QUE É UM PAI AMOROSO QUE
+Dialogue: 0,0:00:07.30,0:00:09.59,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}ENTREGOU {\c&H004EC1F2&}TUDO.{\c&HFFFFFF&} E ESSE {\c&H004EC1F2&}TUDO{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.59,0:00:10.99,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}AQUI, IRMÃOS, É,
+Dialogue: 0,0:00:10.99,0:00:12.84,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}FALA ASSIM: "É JESUS,
+Dialogue: 0,0:00:12.84,0:00:15.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}É JESUS. FALA, JESUS. JESUS!
+Dialogue: 0,0:00:15.30,0:00:16.86,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}O {\c&H004EC1F2&}TUDO{\c&HFFFFFF&} QUE O PAI
+Dialogue: 0,0:00:16.86,0:00:18.90,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}ENTREGOU NÃO É O CÉU,
+Dialogue: 0,0:00:18.90,0:00:20.74,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}TÁ, IRMÃO? É JESUS.
+Dialogue: 0,0:00:20.74,0:00:22.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}O {\c&H004EC1F2&}TUDO{\c&HFFFFFF&} QUE O PAI
+Dialogue: 0,0:00:22.30,0:00:24.26,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}ENTREGOU NÃO É UMA VIDA
+Dialogue: 0,0:00:24.26,0:00:25.37,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}BOA NA TERRA,
+Dialogue: 0,0:00:25.37,0:00:26.82,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}NÃO É UMA VIDA DE
+Dialogue: 0,0:00:26.82,0:00:29.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}GRANDE BONANÇA, NÃO, É JESUS.
+Dialogue: 0,0:00:29.30,0:00:31.60,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}ALELUIA! JESUS É O {\c&H004EC1F2&}TUDO{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.60,0:00:34.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}QUE O PAI ENTREGOU POR NÓS.
+Dialogue: 0,0:00:34.30,0:00:35.81,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}E SE VOCÊ NÃO SE
+Dialogue: 0,0:00:35.81,0:00:37.51,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}CONTENTA COM ISSO,
+Dialogue: 0,0:00:37.51,0:00:40.82,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}INFELIZMENTE OU FELIZMENTE VOCÊ VAI
+Dialogue: 0,0:00:40.82,0:00:42.80,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}TER QUE SE {\c&H004EC1F2&}CONVERTER,{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.80,0:00:44.60,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}PORQUE O {\c&H004EC1F2&}TUDO{\c&HFFFFFF&} QUE O
+Dialogue: 0,0:00:44.60,0:00:46.30,Legenda,,0,0,0,,{\fad(70,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}PAI DEU FOI JESUS.

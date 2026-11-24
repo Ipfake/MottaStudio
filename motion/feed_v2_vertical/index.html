@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Archivo"; src: url("assets/Archivo-VF.ttf") format("truetype"); font-weight: 100 900; font-stretch: 62% 125%; }
+      @font-face { font-family: "Outfit"; src: url("assets/Outfit-VF.ttf") format("truetype"); font-weight: 100 900; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; color: #fff; }
+      .clip { position: absolute; inset: 0; }
+      #base { width: 100%; height: 100%; object-fit: cover; }
+      .grande { display: flex; align-items: center; justify-content: center; }
+      .grande .veu { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 60%, rgba(0,0,0,0) 100%); }
+      .grande h1 { position: relative; text-align: center; font-family: "Archivo"; font-weight: 900; font-stretch: 62%;
+                   font-variation-settings: "wdth" 62, "wght" 900; font-size: 150px; line-height: 0.92; max-width: 980px; letter-spacing: 0.005em;
+                   text-shadow: 0 4px 30px rgba(0,0,0,.45); }
+      .grande h1 span { display: block; }
+      .grande .verm { color: #E01B1B; }
+      .peq { display: flex; align-items: flex-end; justify-content: center; padding-bottom: 330px; }
+      .peq p { max-width: 960px; text-align: center; font-family: "Outfit"; font-weight: 500; font-size: 40px; text-shadow: 0 2px 10px rgba(0,0,0,.8), 0 0 2px rgba(0,0,0,.9); }
+      #fim { background: rgba(4,8,16,.86); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      #fim .logo { width: 230px; height: 230px; margin-bottom: 28px; }
+      #fim .igreja { font-family: "Outfit"; font-weight: 700; font-size: 26px; letter-spacing: .32em; }
+      #fim .insta { font-family: "Outfit"; font-weight: 400; font-size: 24px; color: #b8c6dc; margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="63.0" data-width="1080" data-height="1920" data-fps="30">
+      <video id="base" class="clip" src="midia/base.mp4" data-start="0" data-duration="63.0" data-has-audio="true"></video>
+            <div id="g0" class="clip grande" data-start="0.25" data-duration="2.90"><div class="veu"></div><h1><span class="">DEUS TEM UM PLANO</span><span class="verm">DE REDENÇÃO</span></h1></div>
+      <div id="g1" class="clip grande" data-start="11.2" data-duration="2.10"><div class="veu"></div><h1><span class="">NÃO É POLÍTICO.</span></h1></div>
+      <div id="g2" class="clip grande" data-start="17.1" data-duration="2.10"><div class="veu"></div><h1><span class="">NÃO É ECONÔMICO,</span></h1></div>
+      <div id="g3" class="clip grande" data-start="19.2" data-duration="2.10"><div class="veu"></div><h1><span class="">NÃO É TECNOLÓGICO.</span></h1></div>
+      <div id="g4" class="clip grande" data-start="24.6" data-duration="3.00"><div class="veu"></div><h1><span class="verm">É ESPIRITUAL.</span></h1></div>
+      <div id="g5" class="clip grande" data-start="32.0" data-duration="1.60"><div class="veu"></div><h1><span class="verm">A CRUZ</span></h1></div>
+      <div id="g6" class="clip grande" data-start="38.85" data-duration="1.25"><div class="veu"></div><h1><span class="">O CALVÁRIO</span></h1></div>
+      <div id="g7" class="clip grande" data-start="50.45" data-duration="1.70"><div class="veu"></div><h1><span class="">DO SEU PROPÓSITO</span></h1></div>
+      <div id="g8" class="clip grande" data-start="52.15" data-duration="2.85"><div class="veu"></div><h1><span class="verm">DE SALVAÇÃO.</span></h1></div>
+      <div id="s0" class="clip peq" data-start="6.15" data-duration="1.85"><p>Então, todos hão de concordar comigo</p></div>
+      <div id="s1" class="clip peq" data-start="8.85" data-duration="2.35"><p>que o maior problema da humanidade hoje</p></div>
+      <div id="s2" class="clip peq" data-start="14.85" data-duration="2.25"><p>O maior problema da humanidade hoje</p></div>
+      <div id="s3" class="clip peq" data-start="21.75" data-duration="2.85"><p>O maior problema da humanidade hoje</p></div>
+      <div id="s4" class="clip peq" data-start="33.6" data-duration="4.60"><p>estava no centro do plano eterno de Deus.</p></div>
+      <div id="s5" class="clip peq" data-start="40.15" data-duration="2.25"><p>não foi uma tentativa de Deus</p></div>
+      <div id="s6" class="clip peq" data-start="42.4" data-duration="3.90"><p>resolver um problema inesperado,</p></div>
+      <div id="s7" class="clip peq" data-start="48.3" data-duration="2.15"><p>mas foi a manifestação</p></div>
+      <div id="fim" class="clip" data-start="57.4" data-duration="5.60">
+  <img class="logo" src="assets/logo.png" alt="">
+  <p class="igreja">IGREJA LIVRES EM CRISTO</p>
+  <p class="insta">@igrejalivres_em_cristo</p>
+</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+            tl.fromTo("#g0 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 0.25);
+      tl.fromTo("#g0 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 0.25);
+      tl.fromTo("#g0 h1 span:nth-child(2)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 0.37);
+      tl.to("#g0", {opacity: 0, duration: 0.14}, 3.00);
+      tl.fromTo("#g1 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 11.20);
+      tl.fromTo("#g1 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 11.20);
+      tl.to("#g1", {opacity: 0, duration: 0.14}, 13.15);
+      tl.fromTo("#g2 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 17.10);
+      tl.fromTo("#g2 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 17.10);
+      tl.to("#g2", {opacity: 0, duration: 0.14}, 19.05);
+      tl.fromTo("#g3 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 19.20);
+      tl.fromTo("#g3 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 19.20);
+      tl.to("#g3", {opacity: 0, duration: 0.14}, 21.15);
+      tl.fromTo("#g4 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 24.60);
+      tl.fromTo("#g4 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 24.60);
+      tl.to("#g4", {opacity: 0, duration: 0.14}, 27.45);
+      tl.fromTo("#g5 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 32.00);
+      tl.fromTo("#g5 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 32.00);
+      tl.to("#g5", {opacity: 0, duration: 0.14}, 33.45);
+      tl.fromTo("#g6 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 38.85);
+      tl.fromTo("#g6 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 38.85);
+      tl.to("#g6", {opacity: 0, duration: 0.14}, 39.95);
+      tl.fromTo("#g7 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 50.45);
+      tl.fromTo("#g7 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 50.45);
+      tl.to("#g7", {opacity: 0, duration: 0.14}, 52.00);
+      tl.fromTo("#g8 .veu", {opacity: 0}, {opacity: 1, duration: 0.2}, 52.15);
+      tl.fromTo("#g8 h1 span:nth-child(1)", {opacity: 0, scale: 1.18, y: 14}, {opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out"}, 52.15);
+      tl.to("#g8", {opacity: 0, duration: 0.14}, 54.85);
+      tl.fromTo("#s0 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 6.15);
+      tl.to("#s0 p", {opacity: 0, duration: 0.15}, 7.84);
+      tl.fromTo("#s1 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 8.85);
+      tl.to("#s1 p", {opacity: 0, duration: 0.15}, 11.04);
+      tl.fromTo("#s2 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 14.85);
+      tl.to("#s2 p", {opacity: 0, duration: 0.15}, 16.94);
+      tl.fromTo("#s3 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 21.75);
+      tl.to("#s3 p", {opacity: 0, duration: 0.15}, 24.44);
+      tl.fromTo("#s4 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 33.60);
+      tl.to("#s4 p", {opacity: 0, duration: 0.15}, 38.04);
+      tl.fromTo("#s5 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 40.15);
+      tl.to("#s5 p", {opacity: 0, duration: 0.15}, 42.24);
+      tl.fromTo("#s6 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 42.40);
+      tl.to("#s6 p", {opacity: 0, duration: 0.15}, 46.14);
+      tl.fromTo("#s7 p", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.22, ease: "power2.out"}, 48.30);
+      tl.to("#s7 p", {opacity: 0, duration: 0.15}, 50.29);
+      tl.fromTo("#fim", {opacity: 0}, {opacity: 1, duration: 1.0, ease: "power2.out"}, 57.40);
+      tl.fromTo("#fim .logo", {opacity: 0, scale: 0.88}, {opacity: 1, scale: 1, duration: 1.1, ease: "power3.out"}, 57.70);
+      tl.fromTo("#fim .igreja", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.7}, 58.30);
+      tl.fromTo("#fim .insta", {opacity: 0}, {opacity: 1, duration: 0.7}, 58.70);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

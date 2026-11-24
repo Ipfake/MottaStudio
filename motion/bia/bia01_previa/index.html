@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- HTML (HyperFrames): composição gerada por scripts/comp_bia.py — não editar à mão -->
+<html lang="pt-BR"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script><style>
+@font-face { font-family: "Outfit"; src: url("assets/Outfit-VF.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Archivo"; src: url("assets/Archivo-VF.ttf") format("truetype"); font-weight: 100 900; font-stretch: 62% 125%; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 100%; height: 100%; color: #fff; overflow: hidden; }
+#base { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; object-position: 50% 26%; }
+#gtop { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; object-fit: cover; filter: saturate(0.72) contrast(1.06) brightness(0.93); }
+.broll { object-fit: cover; filter: saturate(0.72) contrast(1.06) brightness(0.93); }
+.broll.cheia { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.broll.janela { position: absolute; left: 110px; width: 860px; top: 1180px; height: 600px; border-radius: 44px; overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0,0,0,.55); }
+.cond { font-family: "Archivo"; font-stretch: 62%; font-weight: 900; text-transform: uppercase; }
+.caixa { position: absolute; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; z-index: 5; }
+.caixa p { padding: 6px 30px 10px; line-height: 1; white-space: nowrap; }
+.caixa .l1 { background: #E0603A; color: #F6E3CF; font-size: 66px; transform-origin: 50% 50%; }
+.caixa .l2 { background: #F6E3CF; color: #E0603A; font-size: 112px; margin-top: -2px; }
+.leg { position: absolute; left: 70px; right: 70px; text-align: center; z-index: 6; }
+.leg p { font: 600 48px/1.2 "Outfit"; color: #F4E6A6; text-shadow: 0 2px 10px rgba(0,0,0,.9), 0 0 2px rgba(0,0,0,.8); text-wrap: balance; }
+.frase { position: absolute; left: 40px; right: 40px; text-align: center; z-index: 6; }
+.frase p { font: 300 96px/1.05 "Outfit"; text-transform: uppercase; text-shadow: 0 4px 24px rgba(0,0,0,.75); white-space: nowrap; }
+.nome { position: absolute; left: 90px; z-index: 6; text-shadow: 0 3px 16px rgba(0,0,0,.75); }
+.nome .n0 { font: 700 34px "Outfit"; margin-bottom: -10px; }
+.nome .n1 { font: 600 104px/1.05 "Outfit"; color: #E0603A; letter-spacing: -.02em; }
+.nome .n2 { font: 700 25px "Outfit"; letter-spacing: .06em; }
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1080" data-height="1920" data-fps="30">
+<video id="base" class="clip" src="midia/base_v2.mp4" data-start="0" data-duration="9" data-has-audio="true"></video>
+<video id="gtop" class="clip" src="imagens/gancho_03_pexels_8524155.mp4" data-start="0" data-duration="4.71" data-media-start="1.0" muted data-volume="0"></video>
+<div id="gcx" class="clip caixa" data-start="0" data-duration="4.71" style="top:850px"><p class="l1 cond" style="font-size:55px">UM ABUSADOR FOGE DE CRIANÇAS</p><p class="l2 cond" style="font-size:69px">COM ESSAS 3 CARACTERÍSTICAS</p></div>
+<div id="l5" class="clip leg" data-start="5.55" data-duration="0.89" style="top:1150px"><p>que uma criança</p></div>
+<div id="l6" class="clip leg" data-start="6.44" data-duration="1.00" style="top:1150px"><p>esteja totalmente</p></div>
+<div id="l7" class="clip leg" data-start="7.44" data-duration="0.63" style="top:1150px"><p>protegida</p></div>
+<div id="l8" class="clip leg" data-start="8.07" data-duration="0.67" style="top:1150px"><p>mas existem três</p></div>
+<div id="e0" class="clip frase" data-start="8.74" data-duration="2.30" style="top:1110px"><p>3 CARACTERÍSTICAS</p></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+window.__timelines["main"] = tl;
+tl.set("#base", {y: 710}, 0);
+tl.to("#base", {y: 0, duration: 0.45, ease: "power3.inOut"}, 4.26);
+tl.to("#gtop", {y: -960, duration: 0.45, ease: "power3.inOut"}, 4.26);
+tl.to("#gcx", {y: -960, opacity: 0, duration: 0.45, ease: "power3.inOut"}, 4.26);
+tl.fromTo("#gcx", {scale: .86, opacity: 0}, {scale: 1, opacity: 1, duration: .28, ease: "back.out(2)"}, 0.05);
+tl.fromTo("#l5 p", {y: 10, opacity: 0}, {y: 0, opacity: 1, duration: .12, ease: "power2.out"}, 5.55);
+tl.fromTo("#l6 p", {y: 10, opacity: 0}, {y: 0, opacity: 1, duration: .12, ease: "power2.out"}, 6.44);
+tl.fromTo("#l7 p", {y: 10, opacity: 0}, {y: 0, opacity: 1, duration: .12, ease: "power2.out"}, 7.44);
+tl.fromTo("#l8 p", {y: 10, opacity: 0}, {y: 0, opacity: 1, duration: .12, ease: "power2.out"}, 8.07);
+tl.fromTo("#e0 p", {opacity: 0, scale: 1.15}, {opacity: 1, scale: 1, duration: .45, ease: "power2.out"}, 8.74);
+</script></body></html>

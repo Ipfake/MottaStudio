@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "historyId": "82812216-6b22-47c8-b727-7f66c15cee22",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/Fraunces-Italic-VF.ttf": {
+      "hash": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\b2\\b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01"
+    },
+    "assets/Outfit-VF.ttf": {
+      "hash": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\fc\\fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/logo_azul.png": {
+      "hash": "a978d7f6e7083f3c9a5c2bfcced9896df6a6f84cfe22f9049848eb312f0dd6ad",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\a9\\a978d7f6e7083f3c9a5c2bfcced9896df6a6f84cfe22f9049848eb312f0dd6ad"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "c584f1e665285ffffb9013b2cae9eaf4e1aafa3964612b042a381d27224b9acd",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\c5\\c584f1e665285ffffb9013b2cae9eaf4e1aafa3964612b042a381d27224b9acd"
+    },
+    "meta.json": {
+      "hash": "364ce5da3f790e6c206ee7cb8becd8bc8bd5cd8cf7c1915292ce9b5501db1c29",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\36\\364ce5da3f790e6c206ee7cb8becd8bc8bd5cd8cf7c1915292ce9b5501db1c29"
+    },
+    "package.json": {
+      "hash": "33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\33\\33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525"
+    },
+    "render.log": {
+      "hash": "a0753b0f35084fb3df538ab598af0e373b40c109a4923fd254cd014c8e273f99",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\a0\\a0753b0f35084fb3df538ab598af0e373b40c109a4923fd254cd014c8e273f99"
+    },
+    "tempos.json": {
+      "hash": "2a18cf65996ad240c46d8a10e2f63d89dec09a2ae292c8d1fa50a329a6ad8f3f",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\2a\\2a18cf65996ad240c46d8a10e2f63d89dec09a2ae292c8d1fa50a329a6ad8f3f"
+    },
+    "midia/base.mp4": {
+      "hash": "1f82dd088cb7b9e7f738058c23680201910e81aa7bec44967cbf7099697c82b2",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\82812216-6b22-47c8-b727-7f66c15cee22\\blobs\\1f\\1f82dd088cb7b9e7f738058c23680201910e81aa7bec44967cbf7099697c82b2"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "a1994153-a91f-4a3b-866f-644d8ae7a7e3",
+      "completedAt": 1794582311442,
+      "output": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\cortes_reforma\\corte_04\\renders\\corte_04.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

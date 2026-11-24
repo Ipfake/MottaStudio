@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Legenda,Bahnschrift,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,92,100,0,0,1,4,3,2,90,90,430,1
+Style: Titulo,Bahnschrift,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,92,100,1,0,1,3,3,8,90,90,440,1
+Style: Barra,Bahnschrift,10,&H000000DB&,&H000000DB&,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.20,0:00:03.40,Titulo,,0,0,0,,{\fad(300,400)\q2}ESPERANÇA\NEM VEZ DE PÂNICO
+Dialogue: 1,0:00:00.35,0:00:03.40,Barra,,0,0,0,,{\an8\pos(540,628)\fad(200,400)\fscx0\t(0,350,\fscx100)\p1}m -80 0 l 80 0 80 9 -80 9{\p0}
+Dialogue: 0,0:00:00.00,0:00:01.80,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}A IGREJA, ELA NÃO DEVE
+Dialogue: 0,0:00:01.80,0:00:04.82,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}OLHAR PARA OS ACONTECIMENTOS MUNDIAIS
+Dialogue: 0,0:00:04.82,0:00:06.13,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}APENAS COM MEDO,
+Dialogue: 0,0:00:06.13,0:00:07.60,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}COM OLHAR DE MEDO,
+Dialogue: 0,0:00:07.60,0:00:10.30,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}MAS COM {\c&H000000DB&}DISCERNIMENTO{\c&HFFFFFF&} ESPIRITUAL.
+Dialogue: 0,0:00:10.30,0:00:12.25,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}NÓS NÃO FOMOS CHAMADOS PARA
+Dialogue: 0,0:00:12.25,0:00:13.90,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}TENTAR ADIVINHAR DATAS,
+Dialogue: 0,0:00:13.90,0:00:16.07,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}MAS PARA PERMANECERMOS FIÉIS À
+Dialogue: 0,0:00:16.07,0:00:17.36,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}PALAVRA DO SENHOR.
+Dialogue: 0,0:00:17.36,0:00:18.30,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}NÓS NÃO FOMOS
+Dialogue: 0,0:00:18.30,0:00:21.07,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}CHAMADOS PARA ESPALHAR O PÂNICO,
+Dialogue: 0,0:00:21.07,0:00:22.88,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}MUITO PELO CONTRÁRIO,
+Dialogue: 0,0:00:22.88,0:00:25.30,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}MAS PARA ANUNCIAR {\c&H000000DB&}ESPERANÇA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.30,0:00:28.07,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}NÓS NÃO FOMOS CHAMADOS PARA
+Dialogue: 0,0:00:28.07,0:00:30.63,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}INTERPRETAR O MUNDO SEM A
+Dialogue: 0,0:00:30.63,0:00:34.02,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}BÍBLIA, MAS PARA INTERPRETARMOS O
+Dialogue: 0,0:00:34.02,0:00:36.27,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}MUNDO À LUZ DA PALAVRA
+Dialogue: 0,0:00:36.27,0:00:37.30,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}DO SENHOR.
+Dialogue: 0,0:00:37.30,0:00:39.01,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}OS JORNAIS, AS MANCHETES,
+Dialogue: 0,0:00:39.01,0:00:40.45,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}ELAS VÃO MUDAR A TODO
+Dialogue: 0,0:00:40.45,0:00:42.50,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}TEMPO. AS NARRATIVAS VÃO MUDAR
+Dialogue: 0,0:00:42.50,0:00:43.39,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}A TODO TEMPO.
+Dialogue: 0,0:00:43.39,0:00:45.30,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}MAS A PALAVRA DO SENHOR, ELA
+Dialogue: 0,0:00:45.30,0:00:48.97,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}{\c&H000000DB&}PERMANECE{\c&HFFFFFF&} PARA SEMPRE.
+Dialogue: 0,0:00:48.97,0:00:51.47,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}ELA É {\c&H000000DB&}IMUTÁVEL,{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.47,0:00:56.30,Legenda,,0,0,0,,{\fad(70,0)\fscx86\fscy94\t(0,110,\fscx92\fscy100)}ELA NUNCA VAI MUDAR. ALELUIA!

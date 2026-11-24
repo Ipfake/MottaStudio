@@ -1,0 +1,5 @@
+corte_01 60.6s 179 palavras 1 trocas de câmera
+corte_02 45.8s 131 palavras 3 trocas de câmera
+corte_03 29.5s 75 palavras 1 trocas de câmera
+corte_04 44.4s 114 palavras 0 trocas de câmera
+corte_05 55.0s 156 palavras 2 trocas de câmera

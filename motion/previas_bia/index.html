@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- HTML (HyperFrames): prévias de estilo do vídeo BIA (Dra. Bia) — 3 opções no mesmo quadro real (bia01, "A primeira característica é saber dizer não") -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Outfit"; src: url("assets/Outfit-VF.ttf") format("truetype"); font-weight: 100 900; }
+      @font-face { font-family: "Archivo"; src: url("assets/Archivo-VF.ttf") format("truetype"); font-weight: 100 900; font-stretch: 62% 125%; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; color: #fff; }
+      .clip { position: absolute; inset: 0; overflow: hidden; }
+      .bg, .pessoa { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .tag { position: absolute; left: 40px; top: 150px; z-index: 9; font: 700 32px "Outfit"; color: #fff; background: rgba(0,0,0,.72); padding: 8px 18px; border-radius: 10px; }
+      .cond { font-family: "Archivo"; font-stretch: 62%; font-weight: 900; text-transform: uppercase; }
+      .leg { position: absolute; left: 80px; right: 80px; text-align: center; font: 600 46px/1.2 "Outfit"; color: #F4E6A6;
+             text-shadow: 0 2px 10px rgba(0,0,0,.85); text-wrap: balance; }
+
+      /* A — fiel ao modelo: fundo vermelho com a palavra repetida atrás dela + palavra com brilho na frente */
+      .redbg { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, #D81E24 0%, #A3121A 70%, #6E0A10 100%); }
+      .rep { position: absolute; left: -60px; right: -60px; top: -40px; display: flex; flex-direction: column; line-height: .86; }
+      .rep span { font-size: 330px; letter-spacing: -.01em; white-space: nowrap; color: #F0363B; opacity: .85; }
+      .rep span:nth-child(even) { margin-left: -240px; color: #B5141B; }
+      .vinheta { position: absolute; inset: 0; background: linear-gradient(transparent 55%, rgba(0,0,0,.55)); }
+      .glow { position: absolute; left: 0; right: 0; top: 1400px; text-align: center; font-size: 190px; line-height: 1; color: #FF2A2A;
+              text-shadow: 0 0 18px rgba(255,40,40,.9), 0 0 60px rgba(255,20,20,.6), 0 6px 30px rgba(0,0,0,.6); letter-spacing: .005em; }
+
+      /* B — caixa coral e creme (a mesma linguagem do título do gancho do modelo) */
+      .caixa { position: absolute; left: 0; right: 0; top: 1190px; display: flex; flex-direction: column; align-items: center; }
+      .caixa p { padding: 6px 30px 10px; line-height: 1; }
+      .caixa .l1 { background: #E0603A; color: #F6E3CF; font-size: 74px; }
+      .caixa .l2 { background: #F6E3CF; color: #E0603A; font-size: 128px; margin-top: -2px; }
+      .sombraB { position: absolute; left: 0; right: 0; bottom: 0; height: 900px; background: linear-gradient(transparent, rgba(0,0,0,.45)); }
+
+      /* C — número gigante atrás dela + rótulo fino espaçado (como o "3 PALAVRAS" do modelo) */
+      .num { position: absolute; left: 40px; top: 120px; font-size: 1000px; line-height: 1; color: rgba(244,230,166,.0);
+             -webkit-text-stroke: 6px rgba(244,230,166,.85); }
+      .rot { position: absolute; left: 60px; right: 60px; top: 1400px; text-align: center; font: 300 92px/1.05 "Outfit"; letter-spacing: .02em;
+             text-transform: uppercase; text-shadow: 0 4px 24px rgba(0,0,0,.7); }
+      .rot b { font-weight: 800; color: #F4E6A6; }
+      .sombraC { position: absolute; left: 0; right: 0; bottom: 0; height: 1000px; background: linear-gradient(transparent, rgba(0,0,0,.55)); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1080" data-height="1920" data-fps="30">
+      <div id="A" class="clip" data-start="0" data-duration="3">
+        <div class="redbg"></div>
+        <div class="rep cond"><span>dizer não dizer não</span><span>dizer não dizer não</span><span>dizer não dizer não</span><span>dizer não dizer não</span></div>
+        <img class="pessoa" src="assets/pessoa.png" alt="">
+        <div class="vinheta"></div>
+        <p class="leg" style="top:1165px">a primeira característica é</p>
+        <p class="glow cond">dizer não</p>
+        <p class="tag">A · Fiel ao modelo</p>
+      </div>
+      <div id="B" class="clip" data-start="3" data-duration="3">
+        <img class="bg" src="assets/q_33.55.jpg" alt="">
+        <div class="sombraB"></div>
+        <div class="caixa cond"><p class="l1">a primeira característica</p><p class="l2">saber dizer não</p></div>
+        <p class="tag">B · Caixa coral do gancho</p>
+      </div>
+      <div id="C" class="clip" data-start="6" data-duration="3">
+        <img class="bg" src="assets/q_33.55.jpg" alt="">
+        <p class="num cond">1</p>
+        <img class="pessoa" src="assets/pessoa.png" alt="">
+        <div class="sombraC"></div>
+        <p class="rot">saber <b>dizer não</b></p>
+        <p class="leg" style="top:1165px">a primeira característica é</p>
+        <p class="tag">C · Número atrás + rótulo fino</p>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,192 @@
+{
+ "projeto": "2026-11-19_BIA",
+ "perfil": "bia",
+ "pasta": "BIA",
+ "video": "BIA/20261116_171233.mp4",
+ "modelo": "BIA/modelo/VIDEO 23.mp4",
+ "transcricao_youtube": "colada pelo Matheus em 23/11 -> BIA/_CLAUDE/transcricao_colada_bia02.txt (lacuna 0:57-1:25: provável retomada; começa com \"2)\" = provavelmente (0:02))",
+ "formato": "igual ao modelo (conferir na edit-preparar)",
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "trechos": "concluido",
+  "estilo": "concluido",
+  "montar": "concluido",
+  "entregar": "aguardando_aprovacao"
+ },
+ "cortes": [
+  {
+   "id": "bia01",
+   "json": "BIA/_CLAUDE/bia01.json",
+   "titulo": "3 características que dificultam a aproximação de um abusador",
+   "duracao_s": 169.09,
+   "trechos": 3,
+   "status": "entregue v3 (19/11), aguardando aprovação",
+   "estilo": "B caixa coral + legenda marca-texto (Bia)",
+   "comp": "motion/bia/bia01_v3/index.html (render em pasta limpa; saída em motion/bia/bia01_renders/)",
+   "entrega": "BIA/cortes/bia01_3_caracteristicas_v3.mp4",
+   "versoes": {
+    "v1": "frase da 3ª característica repetida (1:39/1:42) e corte seco em 0:04 — corrigidos na v2",
+    "v2": "trecho 2 a partir de 'Parece simples' (bruto 1:51,6); saída suave do gancho; 1º zoom em 0:16",
+    "v3": "legenda marca-texto mais baixa (73%), palavras-chave em coral; sem imagens de banco (espaços para o Matheus)"
+   },
+   "espacos_broll": [
+    {
+     "onde": "gancho (topo 1080x850)",
+     "ini": 0.0,
+     "fim": 4.26,
+     "obs": "a área sobe 960 px de 4,26 a 4,71"
+    },
+    {
+     "ini": 60.2,
+     "fim": 63.6,
+     "tipo": "cheia",
+     "fala": "pode contar o que aconteceu"
+    },
+    {
+     "ini": 75.17,
+     "fim": 78.37,
+     "tipo": "janela",
+     "fala": "presentes, elogios"
+    },
+    {
+     "ini": 92.67,
+     "fim": 96.07,
+     "tipo": "cheia",
+     "fala": "escute seu filho"
+    },
+    {
+     "ini": 119.11,
+     "fim": 122.31,
+     "tipo": "janela",
+     "fala": "pedir privacidade"
+    },
+    {
+     "ini": 134.9,
+     "fim": 138.9,
+     "tipo": "cheia",
+     "fala": "quanto mais ela conhece"
+    },
+    {
+     "ini": 147.32,
+     "fim": 150.92,
+     "tipo": "cheia",
+     "fala": "Proteger nossos filhos"
+    }
+   ]
+  },
+  {
+   "id": "bia02",
+   "json": "BIA/_CLAUDE/bia02.json",
+   "video": "BIA/20261116_171233.mp4",
+   "status": "entregue v1 (23/11), aguardando aprovação",
+   "musica": "sem som de fundo",
+   "broll": "espaços livres para o Matheus encaixar, igual à v3 do bia01 (tabela de tempos na entrega)",
+   "estilo": "B karaokê (Bia) + gancho 'faz toda a diferença'",
+   "titulo": "Crise de birra intensa",
+   "duracao_s": 160.9,
+   "trechos": 2,
+   "comp": "motion/bia/bia02/index.html",
+   "entrega": "BIA/cortes/bia02_crise_de_birra.mp4",
+   "ficha": "contexto geral/bia_crise_de_birra.md"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p01",
+   "etapa": "preparar",
+   "texto": "Sem transcrição do YouTube: confirmar se há fala no vídeo e como transcrever (Whisper bloqueado)",
+   "resolvida": true
+  },
+  {
+   "id": "p02",
+   "etapa": "estilo",
+   "texto": "Criar perfil novo contexto geral/perfis/bia/ a partir do vídeo modelo (VIDEO 23)",
+   "resolvida": true
+  },
+  {
+   "id": "p03",
+   "etapa": "trechos",
+   "texto": "Lacunas da transcrição 1:42-1:55 e 2:31-2:47: prováveis retomadas; confirmar no espectrograma",
+   "resolvida": true
+  },
+  {
+   "id": "p04",
+   "etapa": "estilo",
+   "texto": "Confirmar grafia do sobrenome (transcrição: Rodigueri), fonte das imagens de apoio e trilha, e uso da palavra 'pedófilo' na tela",
+   "resolvida": true
+  },
+  {
+   "id": "p05",
+   "etapa": "estilo",
+   "texto": "Confirmar fonte das imagens de apoio e trilha, e uso da palavra 'pedófilo' na tela",
+   "resolvida": true
+  },
+  {
+   "id": "p06",
+   "etapa": "montar",
+   "texto": "bia01 usa fusão de 0,25 s no mesmo enquadramento + pausa congelada de 0,45 s no fim do trecho 1 (aprovado); o emendar_trechos.py faz corte seco + cruzamento 0,3: adaptar antes da base",
+   "resolvida": true
+  },
+  {
+   "id": "p07",
+   "etapa": "montar",
+   "texto": "Buscar imagens de apoio no Pexels/Pixabay (cenas seguras), mostrar folha ao Matheus e só baixar com o ok",
+   "resolvida": true
+  },
+  {
+   "id": "p08",
+   "etapa": "montar",
+   "texto": "Confirmar textos propostos: gancho 'UM ABUSADOR FOGE DE CRIANÇAS / COM ESSAS 3 CARACTERÍSTICAS', frase-chave '3 CARACTERÍSTICAS', nome 'Dra. Beatriz' + 'PEDIATRA E NEURODESENVOLVIMENTO INFANTIL'",
+   "resolvida": true
+  },
+  {
+   "id": "p09",
+   "etapa": "preparar",
+   "texto": "colar a transcrição do vídeo novo (20261116_171233.mp4), formato (m:ss)",
+   "resolvida": true
+  },
+  {
+   "id": "p10",
+   "etapa": "entregar",
+   "texto": "bia01 v3 aguardando aprovação do Matheus"
+  },
+  {
+   "id": "p11",
+   "etapa": "entregar",
+   "texto": "bia02: frase sem transcrição (final 0:55,6–1:00) — Matheus vai dizer; aprovação da v1"
+  }
+ ],
+ "midia": {
+  "bia02": {
+   "arquivo": "BIA/20261116_171233.mp4",
+   "duracao_s": 187.2,
+   "orientacao": "retrato (rotação -90 nos metadados; 1920x1080 gravado = 1080x1920 na tela)",
+   "fps": "29,82 média, VFR (5583 quadros)",
+   "loudness": "-11,4 LUFS",
+   "retomada": "1a tomada ~40-59,9 s; 2a tomada 62,7-~80,5 s; fala sem transcrição ~80,7-85 s"
+  }
+ },
+ "cliente": {
+  "nome": "Dra. Beatriz Rodegheri (Dra. Bia)"
+ },
+ "estilo": "B · caixa coral do gancho (perfil bia) — prévia motion/previas_bia/previas_estilo_bia.jpg",
+ "musica": "nenhuma — sem som de fundo (pedido 23/11)",
+ "historico": {
+  "bia01": {
+   "video": "BIA/20261116_181904.mp4",
+   "transcricao_youtube": "colada pelo Matheus em 19/11 (formato (m:ss)) -> _CLAUDE/transcricao_colada.txt",
+   "estilo": "B · caixa coral do gancho (perfil bia) — prévia motion/previas_bia/previas_estilo_bia.jpg",
+   "musica": "trilha própria (trilha_pad.py), 13 dB abaixo da voz",
+   "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "trechos": "concluido",
+    "estilo": "concluido",
+    "montar": "concluido",
+    "entregar": "aguardando_aprovacao"
+   }
+  }
+ },
+ "video_atual": "bia02"
+}

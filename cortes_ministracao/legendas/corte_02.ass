@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Legenda,Arial,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,90,90,420,1
+Style: Titulo,Arial,92,&H0000E5FF,&H0000E5FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,8,90,90,230,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Titulo,,0,0,0,,{\fad(250,350)}O tudo que o Pai nos deu
+Dialogue: 0,0:00:00.00,0:00:01.49,Legenda,,0,0,0,,Quando estamos ceando,
+Dialogue: 0,0:00:01.49,0:00:03.58,Legenda,,0,0,0,,estamos sendo fortalecidos pela
+Dialogue: 0,0:00:03.58,0:00:05.68,Legenda,,0,0,0,,convicção do cuidado de um Deus
+Dialogue: 0,0:00:05.68,0:00:07.30,Legenda,,0,0,0,,que é um pai amoroso que
+Dialogue: 0,0:00:07.30,0:00:10.11,Legenda,,0,0,0,,entregou tudo. E esse tudo aqui,
+Dialogue: 0,0:00:10.11,0:00:12.05,Legenda,,0,0,0,,irmãos, é, fala assim:
+Dialogue: 0,0:00:12.05,0:00:13.63,Legenda,,0,0,0,,"É Jesus, é Jesus.
+Dialogue: 0,0:00:13.63,0:00:15.30,Legenda,,0,0,0,,Fala, Jesus. Jesus!
+Dialogue: 0,0:00:15.30,0:00:18.46,Legenda,,0,0,0,,O tudo que o Pai entregou não é o
+Dialogue: 0,0:00:18.46,0:00:20.77,Legenda,,0,0,0,,céu, tá, irmão? É Jesus.
+Dialogue: 0,0:00:20.77,0:00:22.30,Legenda,,0,0,0,,O tudo que o Pai
+Dialogue: 0,0:00:22.30,0:00:24.86,Legenda,,0,0,0,,entregou não é uma vida boa na
+Dialogue: 0,0:00:24.86,0:00:27.51,Legenda,,0,0,0,,terra, não é uma vida de grande
+Dialogue: 0,0:00:27.51,0:00:29.30,Legenda,,0,0,0,,bonança, não é Jesus.
+Dialogue: 0,0:00:29.30,0:00:32.60,Legenda,,0,0,0,,Aleluia! Jesus é o tudo que o Pai
+Dialogue: 0,0:00:32.60,0:00:34.30,Legenda,,0,0,0,,entregou por nós.
+Dialogue: 0,0:00:34.30,0:00:37.02,Legenda,,0,0,0,,E se você não se contenta com
+Dialogue: 0,0:00:37.02,0:00:40.02,Legenda,,0,0,0,,isso, infelizmente ou felizmente
+Dialogue: 0,0:00:40.02,0:00:42.83,Legenda,,0,0,0,,você vai ter que se converter,
+Dialogue: 0,0:00:42.83,0:00:45.74,Legenda,,0,0,0,,porque o tudo que o Pai deu foi
+Dialogue: 0,0:00:45.74,0:00:46.30,Legenda,,0,0,0,,Jesus.

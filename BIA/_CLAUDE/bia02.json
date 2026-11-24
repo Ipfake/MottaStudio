@@ -1,0 +1,547 @@
+{
+ "id": "bia02",
+ "titulo": "Crise de birra intensa: a atitude que ajuda a criança a recuperar o controle",
+ "video": "BIA/20261116_171233.mp4",
+ "ini": 2.5,
+ "fim": 186.0,
+ "extra": 0,
+ "trechos": [
+  [
+   2.5,
+   40.22
+  ],
+  [
+   63.02,
+   186.0
+  ]
+ ],
+ "emenda": {
+  "tipo": "fusao",
+  "dur": 0.25,
+  "pad_fim": [
+   0.45,
+   0.0
+  ],
+  "som": "acrossfade c1=qsin c2=nofade (1ª parte some no silêncio)",
+  "imagem": "xfade fade no MESMO enquadramento",
+  "aprovado": "mesmo método do bia01 (19/11)"
+ },
+ "inicio_de_cada_trecho": [
+  0.0,
+  37.92
+ ],
+ "duracao": 160.9,
+ "destaque": [
+  "crise de birra",
+  "recuperar a calma",
+  "limites"
+ ],
+ "linhas_tempo": "emendado (3º item = tempo no bruto)",
+ "linhas": [
+  [
+   0.0,
+   "Se o seu filho começar a ter uma crise de birra intensa, a forma como você reage pode",
+   2.5
+  ],
+  [
+   6.5,
+   "fazer toda a diferença.",
+   9
+  ],
+  [
+   8.5,
+   "E existe uma atitude simples que pode ajudar a criança a recuperar o controle, mas muitos",
+   11
+  ],
+  [
+   14.5,
+   "pais fazem exatamente o contrário.",
+   17
+  ],
+  [
+   17.5,
+   "Por isso salve esse vídeo agora, porque no meio de uma crise é muito mais difícil lembrar",
+   20
+  ],
+  [
+   22.5,
+   "como agir.",
+   25
+  ],
+  [
+   23.5,
+   "Primeiro, identifique o que está acontecendo.",
+   26
+  ],
+  [
+   26.5,
+   "Se a criança está frustrada, mas ainda consegue conversar, ouvir você e responder ao que está",
+   29
+  ],
+  [
+   31.5,
+   "sendo dito, procure reconhecer o sentimento dela e mantenha os limites com tranquilidade.",
+   34
+  ],
+  [
+   38.0,
+   "Mas se ela começa a gritar intensamente, chorar sem conseguir parar, se jogar no chão,",
+   63.1
+  ],
+  [
+   41.3,
+   "perder a capacidade de escutar o que você está dizendo, a sua abordagem precisa mudar.",
+   66.4
+  ],
+  [
+   47.2,
+   "Porque nesse momento insistir em explicação, exigir obediência imediata ou tentar convencê-la",
+   72.3
+  ],
+  [
+   52.5,
+   "para parar pode aumentar ainda mais a tensão.",
+   77.6
+  ],
+  [
+   55.6,
+   "",
+   80.7
+  ],
+  [
+   59.9,
+   "intensa, a criança pode ter muita dificuldade para organizar o pensamento e controlar suas",
+   85.0
+  ],
+  [
+   65.9,
+   "reações.",
+   91.0
+  ],
+  [
+   66.9,
+   "Por isso, aproxime-se com calma, reduza os estímulos ao redor e utilize frases curtas.",
+   92.0
+  ],
+  [
+   72.9,
+   "Se ela estiver tentando bater, se machucar ou machucar alguém, priorize a segurança",
+   98.0
+  ],
+  [
+   76.9,
+   "e estabeleça os limites sem agressividade.",
+   102.0
+  ],
+  [
+   79.9,
+   "E lembra daquela atitude simples que eu mencionei no início, é ajudar a criança a recuperar",
+   105.0
+  ],
+  [
+   86.9,
+   "a calma antes de tentar ensinar alguma coisa.",
+   112.0
+  ],
+  [
+   89.9,
+   "Isso significa que você não precisa concordar com o comportamento, nem atender a todas as",
+   115.0
+  ],
+  [
+   95.9,
+   "exigências, mas significa apenas compreender que uma criança muito desregulada pode não",
+   121.0
+  ],
+  [
+   101.9,
+   "conseguir aprender enquanto está no auge da crise.",
+   127.0
+  ],
+  [
+   104.9,
+   "Quando ela estiver mais tranquila, converse sobre o que aconteceu, nomeie o sentimento",
+   130.0
+  ],
+  [
+   109.9,
+   "e apresente outras maneiras de lidar com a frustração, mas jamais confunda acolhimento",
+   135.0
+  ],
+  [
+   115.9,
+   "com a ausência de limites e evite gritar, ameaçar ou humilhar a criança para interromper",
+   141.0
+  ],
+  [
+   121.9,
+   "a crise.",
+   147.0
+  ],
+  [
+   122.9,
+   "Essas reações podem aumentar o sofrimento e não ensinam estratégia saudável de regulação",
+   148.0
+  ],
+  [
+   126.9,
+   "emocional.",
+   152.0
+  ],
+  [
+   128.9,
+   "Compartilhe esse vídeo com outros pais, porque saber agir durante uma crise pode transformar",
+   154.0
+  ],
+  [
+   133.9,
+   "a maneira como a família enfrenta esses momentos.",
+   159.0
+  ],
+  [
+   136.9,
+   "Eu sou a doutora Beatriz, doutora Bia para vocês, médica, pediatra com atuação no",
+   162.0
+  ],
+  [
+   141.9,
+   "neurodesenvolvimento infantil.",
+   167.0
+  ],
+  [
+   143.9,
+   "E se você quer aprender a diferenciar comportamentos esperados da infância, daqueles que merecem",
+   169.0
+  ],
+  [
+   149.9,
+   "avaliação médica, já segue o meu perfil.",
+   175.0
+  ],
+  [
+   152.9,
+   "Aqui você vai encontrar orientações fundamentadas na ciência para compreender o desenvolvimento",
+   178.0
+  ],
+  [
+   158.9,
+   "e a saúde emocional das crianças.",
+   184.0
+  ]
+ ],
+ "espacos_broll": [
+  {
+   "id": "gancho",
+   "bruto": [
+    2.5,
+    6.8
+   ],
+   "tipo": "área no topo (tela dividida, como a v3)",
+   "fala": "crise de birra intensa",
+   "final": [
+    0.0,
+    8.72
+   ],
+   "obs": "sobe junto com o texto em 8,72–9,17 s"
+  },
+  {
+   "id": "1",
+   "bruto": [
+    64.0,
+    67.4
+   ],
+   "tipo": "tela cheia",
+   "fala": "gritar intensamente, chorar, se jogar no chão",
+   "final": [
+    38.9,
+    42.3
+   ]
+  },
+  {
+   "id": "2",
+   "bruto": [
+    93.9,
+    97.1
+   ],
+   "tipo": "janela",
+   "fala": "reduza os estímulos ao redor",
+   "final": [
+    68.8,
+    72.0
+   ]
+  },
+  {
+   "id": "3",
+   "bruto": [
+    98.4,
+    101.6
+   ],
+   "tipo": "tela cheia",
+   "fala": "priorize a segurança",
+   "final": [
+    73.3,
+    76.5
+   ]
+  },
+  {
+   "id": "4",
+   "bruto": [
+    131.5,
+    134.7
+   ],
+   "tipo": "janela",
+   "fala": "converse sobre o que aconteceu",
+   "final": [
+    106.4,
+    109.6
+   ]
+  },
+  {
+   "id": "5",
+   "bruto": [
+    142.8,
+    146.3
+   ],
+   "tipo": "tela cheia",
+   "fala": "evite gritar, ameaçar ou humilhar",
+   "final": [
+    117.7,
+    121.2
+   ]
+  },
+  {
+   "id": "6",
+   "bruto": [
+    159.6,
+    163.0
+   ],
+   "tipo": "tela cheia",
+   "fala": "a maneira como a família enfrenta esses momentos",
+   "final": [
+    134.0,
+    137.0
+   ]
+  }
+ ],
+ "espacos_broll_obs": "tempos estimados pela fala; ajustar na edit-montar com a energia da voz. Sem imagem: fica só ela; o Matheus encaixa no editor.",
+ "musica": "nenhuma — sem som de fundo (pedido 23/11)",
+ "conferir": [
+  "fala sem transcrição no bruto 1:20,7–1:25 (final ~0:55,6–1:00): legenda em branco até o Matheus dizer a frase",
+  "'nem tender' corrigido para 'nem atender' (1:55)",
+  "'orientações fundamentais' corrigido para 'fundamentadas' (2:58)",
+  "'não ensinam estratégia saudável' (2:28) — plural?",
+  "tempos das linhas da 2ª tomada estimados pela correlação (deslocamento ~20,5 s)"
+ ],
+ "evitado": [
+  "mão desfocada e silêncio inicial (0:00–0:02,5)",
+  "1ª tomada de 'Mas se ela começa a gritar… tensão' (0:40,2–0:59,9)",
+  "pausas + inclinação para a câmera com mão desfocada (1:00–1:02,6) e inspiração (1:02,6–1:03,0)",
+  "silêncio final (3:06–3:07)"
+ ],
+ "estilo": {
+  "nome": {
+   "l0": "eu sou a",
+   "l1": "Dra. Beatriz",
+   "l2": "PEDIATRA E NEURODESENVOLVIMENTO INFANTIL",
+   "quando": "na apresentação (bruto 2:42)"
+  },
+  "escolhido": "23/11, entre 3 prévias (motion/previas_bia02/previas_estilo_bia02.jpg)",
+  "gancho": {
+   "tipo": "tela dividida: espaço de B-roll vazio no topo (como a v3), ela embaixo",
+   "l1": "a forma como você reage",
+   "l2": "FAZ TODA A DIFERENÇA",
+   "fontes": "l1 Outfit 300 56px branco; l2 Archivo 900 62% coral #E0603A 128px"
+  },
+  "legenda": {
+   "tipo": "karaoke",
+   "fonte": "Outfit 700 60px",
+   "altura": "~1360 px (acima do broche, ~1530 px)",
+   "palavra_tema": "coral #E0603A com sublinhado coral que cresce",
+   "trocas_na_tela": {},
+   "palavras_chave": [
+    "calma",
+    "limites",
+    "segurança",
+    "sentimento",
+    "acolhimento",
+    "frustração",
+    "controle",
+    "crise"
+   ],
+   "max_letras": 26,
+   "max_palavras": 6
+  },
+  "recorte": {
+   "w": 760,
+   "h": 1351,
+   "x": 55,
+   "y": 170,
+   "zoom_alternado": [
+    1.0,
+    1.12
+   ],
+   "troca_s": [
+    4,
+    9
+   ]
+  },
+  "cor": "eq=saturation=0.72:contrast=1.06:gamma=0.95,colorbalance=rs=-0.06:gs=-0.01:bs=0.03:rm=-0.05:bm=0.02:rh=-0.02",
+  "broll": "sem imagens; espaços livres (ver espacos_broll)",
+  "final": "sem cartão final (como o modelo)",
+  "pausas_db": -30,
+  "zoom_inicio_min": 8.0,
+  "planos_zoom": [
+   [
+    0.0,
+    0
+   ],
+   [
+    8.75,
+    1
+   ],
+   [
+    16.99,
+    0
+   ],
+   [
+    23.64,
+    1
+   ],
+   [
+    47.06,
+    0
+   ],
+   [
+    53.46,
+    1
+   ],
+   [
+    65.3,
+    0
+   ],
+   [
+    72.65,
+    1
+   ],
+   [
+    80.12,
+    0
+   ],
+   [
+    84.72,
+    1
+   ],
+   [
+    90.1,
+    0
+   ],
+   [
+    97.17,
+    1
+   ],
+   [
+    102.88,
+    0
+   ],
+   [
+    109.74,
+    1
+   ],
+   [
+    117.87,
+    0
+   ],
+   [
+    122.65,
+    1
+   ],
+   [
+    128.24,
+    0
+   ],
+   [
+    134.88,
+    1
+   ],
+   [
+    141.61,
+    0
+   ],
+   [
+    147.21,
+    1
+   ],
+   [
+    152.81,
+    0
+   ]
+  ]
+ },
+ "base": {
+  "pasta": "motion/bia\\bia02\\midia",
+  "base": "motion/bia\\bia02\\midia\\base_v2.mp4",
+  "audio": "motion/bia\\bia02\\midia\\audio_v2.wav",
+  "duracao": 160.9
+ },
+ "comp": {
+  "gancho": {
+   "modo": "espaco",
+   "ate_fala": "E existe uma atitude simples"
+  },
+  "gancho_y": 770,
+  "broll_modo": "espaco",
+  "leg_y": 1330,
+  "caixa_y": 1260,
+  "eventos": [
+   {
+    "tipo": "nome",
+    "fala": "Eu sou a doutora Beatriz",
+    "dur": 3.6
+   }
+  ],
+  "broll": [
+   {
+    "id": "1",
+    "ini": 38.9,
+    "fim": 42.3,
+    "tipo": "cheia",
+    "fala": "gritar intensamente, chorar, se jogar no chão"
+   },
+   {
+    "id": "2",
+    "ini": 68.8,
+    "fim": 72.0,
+    "tipo": "janela",
+    "fala": "reduza os estímulos ao redor"
+   },
+   {
+    "id": "3",
+    "ini": 73.3,
+    "fim": 76.5,
+    "tipo": "cheia",
+    "fala": "priorize a segurança"
+   },
+   {
+    "id": "4",
+    "ini": 106.4,
+    "fim": 109.6,
+    "tipo": "janela",
+    "fala": "converse sobre o que aconteceu"
+   },
+   {
+    "id": "5",
+    "ini": 117.7,
+    "fim": 121.2,
+    "tipo": "cheia",
+    "fala": "evite gritar, ameaçar ou humilhar"
+   },
+   {
+    "id": "6",
+    "ini": 134.0,
+    "fim": 137.0,
+    "tipo": "cheia",
+    "fala": "a maneira como a família enfrenta esses momentos"
+   }
+  ]
+ }
+}

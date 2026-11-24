@@ -1,0 +1,199 @@
+{
+ "video": "convidado_otho/1- UMA HERANÇA MELHOR _ Otho Rodegheri.mp4",
+ "estilo": "documentario",
+ "seguir": true,
+ "grade": "eq=saturation=0.5:gamma=1.04:contrast=0.95,colorbalance=rs=0.06:gs=0.02:bs=-0.06:rm=0.04:bm=-0.04,",
+ "sobre": "UMA HERANÇA MELHOR · OTHO RODEGHERI",
+ "extra": 2.8,
+ "titulos": [],
+ "abertura": [],
+ "id": "corte_02",
+ "titulo": "Carteira de identidade",
+ "ini": 7638.3,
+ "fim": 7699.5,
+ "louvor": {
+  "ini": 3189.0,
+  "dif_db": 13,
+  "insertos": []
+ },
+ "destaque": [
+  "trabalho",
+  "identidade",
+  "relacionamento",
+  "salário",
+  "conhecer"
+ ],
+ "linhas": [
+  [
+   7638.3,
+   "Terceira coisa que eu aprendo com isso, Deus não"
+  ],
+  [
+   7640.0,
+   "vem te dar uma carteira de trabalho, ele veio te dar uma carteira de identidade."
+  ],
+  [
+   7648.0,
+   "Esse menino aqui, ele tá trabalhando pro pai dele, ele esqueceu do relacionamento. Ele fala: Pai, eu"
+  ],
+  [
+   7655.0,
+   "fiz a minha parte. Eu trabalhei pro Senhor."
+  ],
+  [
+   7660.0,
+   "Eu nunca te desobedeci. Cadê o meu salário?"
+  ],
+  [
+   7667.0,
+   "Por que que eu tô doente? Por que que meu filho se desviou? Por que que eu não prospero? Eu sei, eu sempre trabalhei pro Senhor. Eu estava aqui no"
+  ],
+  [
+   7675.0,
+   "ministério. Cadê o meu salário? Ah, pelo amor de Deus. Você tá aqui para trabalhar?"
+  ],
+  [
+   7682.0,
+   "Eu não te chamo mais de escravos, eu te chamo de amigo. Aleluia. Você tá aqui para trabalhar, você tá errado. Qual"
+  ],
+  [
+   7690.0,
+   "que é o meu propósito? É dançar, é pregar, é cantar? Não. A vida eterna é essa: que conheçam a ti, o"
+  ],
+  [
+   7697.0,
+   "único Deus verdadeiro. Você tá aqui para conhecer o Senhor."
+  ]
+ ],
+ "obs": "estilo A (documentário) escolhido em 17/11; música = louvor ao vivo 'De que vale ter tudo' (53:09)",
+ "cx_mao": [
+  [
+   0.5,
+   0.6
+  ],
+  [
+   2,
+   0.55
+  ],
+  [
+   4,
+   0.53
+  ],
+  [
+   6,
+   0.54
+  ],
+  [
+   8,
+   0.57
+  ],
+  [
+   10,
+   0.56
+  ],
+  [
+   12,
+   0.55
+  ],
+  [
+   14,
+   0.66
+  ],
+  [
+   16,
+   0.38
+  ],
+  [
+   18,
+   0.47
+  ],
+  [
+   20,
+   0.46
+  ],
+  [
+   22,
+   0.5
+  ],
+  [
+   24,
+   0.5
+  ],
+  [
+   26,
+   0.4
+  ],
+  [
+   28,
+   0.38
+  ],
+  [
+   30,
+   0.41
+  ],
+  [
+   32,
+   0.47
+  ],
+  [
+   34,
+   0.47
+  ],
+  [
+   36,
+   0.49
+  ],
+  [
+   38,
+   0.46
+  ],
+  [
+   40,
+   0.46
+  ],
+  [
+   42,
+   0.45
+  ],
+  [
+   44,
+   0.45
+  ],
+  [
+   46,
+   0.43
+  ],
+  [
+   48,
+   0.45
+  ],
+  [
+   50,
+   0.45
+  ],
+  [
+   52,
+   0.43
+  ],
+  [
+   54,
+   0.73
+  ],
+  [
+   56,
+   0.24
+  ],
+  [
+   58,
+   0.51
+  ],
+  [
+   60,
+   0.47
+  ],
+  [
+   62,
+   0.5
+  ]
+ ]
+}

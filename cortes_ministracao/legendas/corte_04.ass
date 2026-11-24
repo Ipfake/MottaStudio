@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Legenda,Arial,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,90,90,420,1
+Style: Titulo,Arial,92,&H0000E5FF,&H0000E5FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,8,90,90,230,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Titulo,,0,0,0,,{\fad(250,350)}Esperança em vez de pânico
+Dialogue: 0,0:00:00.00,0:00:02.68,Legenda,,0,0,0,,A igreja, ela não deve olhar para
+Dialogue: 0,0:00:02.68,0:00:05.35,Legenda,,0,0,0,,os acontecimentos mundiais apenas
+Dialogue: 0,0:00:05.35,0:00:07.62,Legenda,,0,0,0,,com medo, com olhar de medo,
+Dialogue: 0,0:00:07.62,0:00:10.30,Legenda,,0,0,0,,mas com discernimento espiritual.
+Dialogue: 0,0:00:10.30,0:00:12.73,Legenda,,0,0,0,,Nós não fomos chamados para tentar
+Dialogue: 0,0:00:12.73,0:00:14.51,Legenda,,0,0,0,,adivinhar datas, mas para
+Dialogue: 0,0:00:14.51,0:00:16.80,Legenda,,0,0,0,,permanecermos fiéis à palavra do
+Dialogue: 0,0:00:16.80,0:00:18.30,Legenda,,0,0,0,,Senhor. Nós não fomos
+Dialogue: 0,0:00:18.30,0:00:21.07,Legenda,,0,0,0,,chamados para espalhar o pânico,
+Dialogue: 0,0:00:21.07,0:00:22.88,Legenda,,0,0,0,,muito pelo contrário,
+Dialogue: 0,0:00:22.88,0:00:25.30,Legenda,,0,0,0,,mas para anunciar esperança.
+Dialogue: 0,0:00:25.30,0:00:28.05,Legenda,,0,0,0,,Nós não fomos chamados para
+Dialogue: 0,0:00:28.05,0:00:31.40,Legenda,,0,0,0,,interpretar o mundo sem a Bíblia,
+Dialogue: 0,0:00:31.40,0:00:34.76,Legenda,,0,0,0,,mas para interpretarmos o mundo à
+Dialogue: 0,0:00:34.76,0:00:37.30,Legenda,,0,0,0,,luz da palavra do Senhor.
+Dialogue: 0,0:00:37.30,0:00:39.01,Legenda,,0,0,0,,Os jornais, as manchetes,
+Dialogue: 0,0:00:39.01,0:00:40.92,Legenda,,0,0,0,,elas vão mudar a todo tempo.
+Dialogue: 0,0:00:40.92,0:00:42.98,Legenda,,0,0,0,,As narrativas vão mudar a todo
+Dialogue: 0,0:00:42.98,0:00:45.09,Legenda,,0,0,0,,tempo. Mas a palavra do Senhor,
+Dialogue: 0,0:00:45.09,0:00:45.30,Legenda,,0,0,0,,ela
+Dialogue: 0,0:00:45.30,0:00:48.97,Legenda,,0,0,0,,permanece para sempre.
+Dialogue: 0,0:00:48.97,0:00:53.80,Legenda,,0,0,0,,Ela é imutável, ela nunca vai
+Dialogue: 0,0:00:53.80,0:00:56.30,Legenda,,0,0,0,,mudar. Aleluia!

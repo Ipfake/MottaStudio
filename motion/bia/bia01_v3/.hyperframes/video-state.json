@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "historyId": "139d25ca-6b79-43a3-b83b-e676aa891179",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/Archivo-VF.ttf": {
+      "hash": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\0e\\0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+    },
+    "assets/Outfit-VF.ttf": {
+      "hash": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\fc\\fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "c6ec23d54a7be938da3ef99d0edd1d084249a66911faf7d612aa63f41ba7e986",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\c6\\c6ec23d54a7be938da3ef99d0edd1d084249a66911faf7d612aa63f41ba7e986"
+    },
+    "meta.json": {
+      "hash": "2b0656eec1dc008dfb77b097ba016ae208b55a43b5ceb362074943784fdccc70",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\2b\\2b0656eec1dc008dfb77b097ba016ae208b55a43b5ceb362074943784fdccc70"
+    },
+    "package.json": {
+      "hash": "33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\33\\33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525"
+    },
+    "midia/base_v2.mp4": {
+      "hash": "a690dd89cc064ab4124df3d8ea3c0da61258c03c2d5366cb6a36f04fd56e0f31",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\139d25ca-6b79-43a3-b83b-e676aa891179\\blobs\\a6\\a690dd89cc064ab4124df3d8ea3c0da61258c03c2d5366cb6a36f04fd56e0f31"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "19bafba9-3179-45a6-b177-2ea39c962e27",
+      "completedAt": 1795119454720,
+      "output": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\bia\\bia01_renders\\bia01_render_v3.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

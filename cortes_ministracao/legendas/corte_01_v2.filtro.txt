@@ -1,0 +1,1 @@
+[0:v]split=2[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=40[bg];[b]scale=w='1080*(1+0.2*(0+clip((t-34.5)/0.8,0,1)-clip((t-39.3)/0.5,0,1)+clip((t-47.85)/0.8,0,1)-clip((t-53.3)/0.5,0,1)))':h=-2:eval=frame:flags=lanczos[fg];[bg][fg]overlay=x='(W-w)/2':y='(H-h)/2',ass=legendas/corte_01_v2.ass[v]

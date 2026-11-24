@@ -1,0 +1,2 @@
+{"fala_src": "motion/bia\\bia01\\midia\\fala_src.mp4", "duracao": 172.58, "fusoes": [101.84, 138.64]}
+fim: 127

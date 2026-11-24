@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Outfit"; src: url("assets/Outfit-VF.ttf") format("truetype"); font-weight: 100 900; }
+      :root {
+        --azul: #0B1F3A; --azul-claro: #A9C4E8; --destaque: #9CC3FF;
+        --branco: #FFFFFF; --vermelho: #DB0000; --m: 64px;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--azul); }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Outfit", sans-serif; color: var(--branco); }
+      .clip { position: absolute; inset: 0; }
+      #base { width: 100%; height: 100%; object-fit: cover; }
+      .secao { top: 250px; left: var(--m); right: var(--m); bottom: auto; height: 60px; display: flex; align-items: center;
+               font-weight: 600; font-size: 26px; letter-spacing: 0.32em; color: var(--azul-claro); }
+      .secao .traco { display: inline-block; width: 46px; height: 4px; background: var(--vermelho); margin-right: 22px; }
+      .legenda { top: 1040px; bottom: auto; height: 220px; display: flex; align-items: flex-start; justify-content: center; }
+      .legenda p { width: 940px; text-align: center; font-weight: 600; font-size: 50px; line-height: 1.18;
+                   text-shadow: 0 2px 18px rgba(0,0,0,.55); }
+      .legenda .dest { color: var(--destaque); font-weight: 800; }
+      #intro { top: 1000px; bottom: auto; height: 320px; padding: 0 var(--m); }
+      #intro .sobre { font-weight: 600; font-size: 24px; letter-spacing: 0.28em; color: var(--azul-claro); margin-bottom: 18px; }
+      #intro h1 { font-weight: 800; font-size: 82px; line-height: 1.0; letter-spacing: -0.02em; }
+      #intro h1 span { display: block; }
+      #intro .l1 { font-weight: 300; }
+      #intro .linha, #fim .linha { display: block; width: 72px; height: 5px; background: var(--vermelho); margin-top: 26px; transform-origin: left center; }
+      #fim { background: rgba(11,31,58,.82); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+      #fim .logo { width: 230px; height: 230px; margin-bottom: 46px; }
+      #fim h2 { font-weight: 800; font-size: 74px; line-height: 1.05; letter-spacing: -0.02em; }
+      #fim .linha { margin: 34px auto 30px; transform-origin: center; }
+      #fim .insta { font-weight: 500; font-size: 30px; color: var(--azul-claro); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="86.6" data-width="1080" data-height="1350" data-fps="30">
+      <video id="base" class="clip" src="midia/base.mp4" data-start="0" data-duration="86.6" data-has-audio="true"></video>
+            <div id="sec0" class="clip secao" data-start="0.0" data-duration="15.50"><span class="traco"></span>LOUVOR</div>
+      <div id="sec1" class="clip secao" data-start="15.5" data-duration="21.80"><span class="traco"></span>MINISTRAÇÃO · PRESB. RONALDO</div>
+      <div id="sec2" class="clip secao" data-start="37.3" data-duration="11.50"><span class="traco"></span>LOUVOR</div>
+      <div id="sec3" class="clip secao" data-start="48.8" data-duration="22.80"><span class="traco"></span>MINISTRAÇÃO · PRESB. RONALDO</div>
+      <div id="sec4" class="clip secao" data-start="71.6" data-duration="7.40"><span class="traco"></span>LOUVOR</div>
+      <div id="leg0" class="clip legenda" data-start="15.8" data-duration="2.80"><p>Todos hão de concordar comigo</p></div>
+      <div id="leg1" class="clip legenda" data-start="18.6" data-duration="2.00"><p>que o maior problema</p></div>
+      <div id="leg2" class="clip legenda" data-start="20.6" data-duration="2.00"><p>da humanidade hoje</p></div>
+      <div id="leg3" class="clip legenda" data-start="22.6" data-duration="2.20"><p>não é <span class="dest">político</span>.</p></div>
+      <div id="leg4" class="clip legenda" data-start="24.8" data-duration="1.80"><p>O maior problema</p></div>
+      <div id="leg5" class="clip legenda" data-start="26.6" data-duration="1.40"><p>da humanidade hoje</p></div>
+      <div id="leg6" class="clip legenda" data-start="28.0" data-duration="3.80"><p>não é econômico, não é tecnológico.</p></div>
+      <div id="leg7" class="clip legenda" data-start="31.8" data-duration="1.20"><p>O maior problema</p></div>
+      <div id="leg8" class="clip legenda" data-start="33.0" data-duration="1.20"><p>da humanidade hoje</p></div>
+      <div id="leg9" class="clip legenda" data-start="34.2" data-duration="2.80"><p>é <span class="dest">espiritual</span>.</p></div>
+      <div id="leg10" class="clip legenda" data-start="49.1" data-duration="2.90"><p>A <span class="dest">cruz</span> estava no centro</p></div>
+      <div id="leg11" class="clip legenda" data-start="52.0" data-duration="3.10"><p>do plano eterno de Deus.</p></div>
+      <div id="leg12" class="clip legenda" data-start="55.1" data-duration="2.20"><p>O <span class="dest">calvário</span> não foi</p></div>
+      <div id="leg13" class="clip legenda" data-start="57.3" data-duration="2.20"><p>uma tentativa de Deus</p></div>
+      <div id="leg14" class="clip legenda" data-start="59.5" data-duration="4.60"><p>resolver um problema inesperado,</p></div>
+      <div id="leg15" class="clip legenda" data-start="64.1" data-duration="3.70"><p>mas foi a manifestação</p></div>
+      <div id="leg16" class="clip legenda" data-start="67.8" data-duration="3.60"><p>do seu propósito de <span class="dest">salvação</span>.</p></div>
+      <div id="intro" class="clip" data-start="0.6" data-duration="5.00">
+  <p class="sobre">CULTO DE CEIA · IGREJA LIVRES EM CRISTO</p>
+  <h1><span class="l1">Deus tem um</span><span class="l2">plano de redenção</span></h1>
+  <span class="linha"></span>
+</div>
+      <div id="fim" class="clip" data-start="79.0" data-duration="7.60">
+  <img class="logo" src="assets/logo.png" alt="">
+  <h2>Deus tem um<br>plano de redenção</h2>
+  <span class="linha"></span>
+  <p class="insta">@igrejalivres_em_cristo</p>
+</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+            tl.fromTo("#sec0", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.6, ease: "power3.out"}, 0.15);
+      tl.to("#sec0", {opacity: 0, duration: 0.35}, 15.05);
+      tl.fromTo("#sec1", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.6, ease: "power3.out"}, 15.65);
+      tl.to("#sec1", {opacity: 0, duration: 0.35}, 36.85);
+      tl.fromTo("#sec2", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.6, ease: "power3.out"}, 37.45);
+      tl.to("#sec2", {opacity: 0, duration: 0.35}, 48.35);
+      tl.fromTo("#sec3", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.6, ease: "power3.out"}, 48.95);
+      tl.to("#sec3", {opacity: 0, duration: 0.35}, 71.15);
+      tl.fromTo("#sec4", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.6, ease: "power3.out"}, 71.75);
+      tl.to("#sec4", {opacity: 0, duration: 0.35}, 78.55);
+      tl.fromTo("#leg0 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 15.80);
+      tl.to("#leg0 p", {opacity: 0, duration: 0.18}, 18.40);
+      tl.fromTo("#leg1 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 18.60);
+      tl.to("#leg1 p", {opacity: 0, duration: 0.18}, 20.40);
+      tl.fromTo("#leg2 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 20.60);
+      tl.to("#leg2 p", {opacity: 0, duration: 0.18}, 22.40);
+      tl.fromTo("#leg3 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 22.60);
+      tl.to("#leg3 p", {opacity: 0, duration: 0.18}, 24.60);
+      tl.fromTo("#leg4 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 24.80);
+      tl.to("#leg4 p", {opacity: 0, duration: 0.18}, 26.40);
+      tl.fromTo("#leg5 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 26.60);
+      tl.to("#leg5 p", {opacity: 0, duration: 0.18}, 27.80);
+      tl.fromTo("#leg6 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 28.00);
+      tl.to("#leg6 p", {opacity: 0, duration: 0.18}, 31.60);
+      tl.fromTo("#leg7 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 31.80);
+      tl.to("#leg7 p", {opacity: 0, duration: 0.18}, 32.80);
+      tl.fromTo("#leg8 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 33.00);
+      tl.to("#leg8 p", {opacity: 0, duration: 0.18}, 34.00);
+      tl.fromTo("#leg9 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 34.20);
+      tl.to("#leg9 p", {opacity: 0, duration: 0.18}, 36.80);
+      tl.fromTo("#leg10 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 49.10);
+      tl.to("#leg10 p", {opacity: 0, duration: 0.18}, 51.80);
+      tl.fromTo("#leg11 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 52.00);
+      tl.to("#leg11 p", {opacity: 0, duration: 0.18}, 54.90);
+      tl.fromTo("#leg12 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 55.10);
+      tl.to("#leg12 p", {opacity: 0, duration: 0.18}, 57.10);
+      tl.fromTo("#leg13 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 57.30);
+      tl.to("#leg13 p", {opacity: 0, duration: 0.18}, 59.30);
+      tl.fromTo("#leg14 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 59.50);
+      tl.to("#leg14 p", {opacity: 0, duration: 0.18}, 63.90);
+      tl.fromTo("#leg15 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 64.10);
+      tl.to("#leg15 p", {opacity: 0, duration: 0.18}, 67.60);
+      tl.fromTo("#leg16 p", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.28, ease: "power2.out"}, 67.80);
+      tl.to("#leg16 p", {opacity: 0, duration: 0.18}, 71.20);
+      tl.fromTo("#intro .sobre", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.6, ease: "power2.out"}, 0.70);
+      tl.fromTo("#intro .l1", {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: 0.8, ease: "power3.out"}, 0.90);
+      tl.fromTo("#intro .l2", {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: 0.8, ease: "power3.out"}, 1.15);
+      tl.fromTo("#intro .linha", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "power2.inOut"}, 1.60);
+      tl.to("#intro", {opacity: 0, y: -10, duration: 0.5, ease: "power2.in"}, 5.05);
+      tl.fromTo("#fim", {opacity: 0}, {opacity: 1, duration: 0.9, ease: "power2.out"}, 79.00);
+      tl.fromTo("#fim .logo", {scale: 0.85, opacity: 0}, {scale: 1, opacity: 1, duration: 1.0, ease: "power3.out"}, 79.20);
+      tl.fromTo("#fim h2", {opacity: 0, y: 24}, {opacity: 1, y: 0, duration: 0.8, ease: "power3.out"}, 79.70);
+      tl.fromTo("#fim .linha", {scaleX: 0}, {scaleX: 1, duration: 0.6, ease: "power2.inOut"}, 80.20);
+      tl.fromTo("#fim .insta", {opacity: 0}, {opacity: 1, duration: 0.6}, 80.50);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

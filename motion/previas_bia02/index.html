@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Outfit"; src: url("assets/Outfit-VF.ttf") format("truetype"); font-weight: 100 900; }
+      @font-face { font-family: "Archivo"; src: url("assets/Archivo-VF.ttf") format("truetype"); font-weight: 100 900; font-stretch: 62% 125%; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #111; }
+      #root { position: relative; width: 100%; height: 100%; color: #fff; }
+      .clip { position: absolute; inset: 0; overflow: hidden; }
+      .bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .baixo { transform: translateY(520px); }
+      .topo { position: absolute; left: 0; right: 0; top: 0; height: 950px; background: #151515; }
+      .topo span { position: absolute; inset: 60px; border: 3px dashed rgba(255,255,255,.18); border-radius: 24px;
+                   display: flex; align-items: center; justify-content: center; font: 500 30px "Outfit"; letter-spacing: .3em; color: rgba(255,255,255,.3); }
+      .tag { position: absolute; left: 36px; bottom: 36px; z-index: 9; font: 700 34px "Outfit"; background: #222; color: #fff; padding: 8px 18px; border-radius: 10px; }
+      .cond { font-family: "Archivo"; font-stretch: 62%; font-weight: 900; text-transform: uppercase; }
+      .bloco { position: absolute; left: 60px; right: 60px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+      /* A — vermelho com brilho */
+      .A-g1 { font: 600 44px "Outfit"; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.7); margin-bottom: 6px; }
+      .A-g2 { font-size: 150px; line-height: .9; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+      .A-g2 b { color: #FF2A2A; text-shadow: 0 0 22px rgba(255,42,42,.85), 0 0 60px rgba(255,42,42,.5); font-weight: 900; }
+      .A-tema { font-size: 190px; line-height: .9; color: #FF2A2A; text-shadow: 0 0 26px rgba(255,42,42,.9), 0 0 70px rgba(255,42,42,.5); }
+      .A-leg { font: 600 46px "Outfit"; color: #F4E6A6; text-shadow: 0 2px 10px rgba(0,0,0,.85), 0 0 2px #000; }
+      /* B — karaokê */
+      .B-g1 { font: 300 56px "Outfit"; color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+      .B-g2 { font-size: 128px; line-height: .92; color: #E0603A; text-shadow: 0 4px 24px rgba(0,0,0,.5); margin-top: 4px; }
+      .B-k { font: 700 60px/1.2 "Outfit"; text-wrap: balance; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+      .B-k .f { color: rgba(246,227,207,.42); } .B-k .d { color: #F6E3CF; }
+      .B-k .t { color: #E0603A; position: relative; display: inline-block; }
+      .B-k .t::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 8px; border-radius: 4px; background: #E0603A; }
+      /* C — vazado + cheio */
+      .C-g1 { font-size: 112px; line-height: .95; color: transparent; -webkit-text-stroke: 3px #F6E3CF; }
+      .C-g2 { font-size: 112px; line-height: .95; color: #E0603A; text-shadow: 0 4px 24px rgba(0,0,0,.45); }
+      .C-w1 { font: 800 104px/1 "Outfit"; color: transparent; -webkit-text-stroke: 3px #fff; text-transform: lowercase; }
+      .C-w2 { font: 800 132px/1 "Outfit"; color: #E0603A; text-transform: lowercase; text-shadow: 0 4px 22px rgba(0,0,0,.45); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="6" data-width="1080" data-height="1920" data-fps="30">
+      <div class="clip" data-start="0" data-duration="1">
+        <img class="bg baixo" src="assets/q_4.5.jpg" alt=""><div class="topo"><span>ESPAÇO B-ROLL</span></div>
+        <div class="bloco" style="top:700px"><p class="A-g1">se o seu filho começar a ter uma</p><p class="cond A-g2">CRISE DE BIRRA <b>INTENSA</b></p></div>
+        <p class="tag">A · vermelho com brilho</p>
+      </div>
+      <div class="clip" data-start="1" data-duration="1">
+        <img class="bg baixo" src="assets/q_4.5.jpg" alt=""><div class="topo"><span>ESPAÇO B-ROLL</span></div>
+        <div class="bloco" style="top:715px"><p class="B-g1">a forma como você reage</p><p class="cond B-g2">FAZ TODA A DIFERENÇA</p></div>
+        <p class="tag">B · karaokê</p>
+      </div>
+      <div class="clip" data-start="2" data-duration="1">
+        <img class="bg baixo" src="assets/q_4.5.jpg" alt=""><div class="topo"><span>ESPAÇO B-ROLL</span></div>
+        <div class="bloco" style="top:665px"><p class="cond C-g1">MUITOS PAIS FAZEM</p><p class="cond C-g2">EXATAMENTE O CONTRÁRIO</p></div>
+        <p class="tag">C · vazado + cheio</p>
+      </div>
+      <div class="clip" data-start="3" data-duration="1">
+        <img class="bg" src="assets/q_107.5.jpg" alt="">
+        <div class="bloco" style="top:1130px"><p class="cond A-tema">CALMA</p></div>
+        <div class="bloco" style="top:1410px"><p class="A-leg">recuperar a calma</p></div>
+        <p class="tag">A · vermelho com brilho</p>
+      </div>
+      <div class="clip" data-start="4" data-duration="1">
+        <img class="bg" src="assets/q_107.5.jpg" alt="">
+        <div class="bloco" style="top:1360px"><p class="B-k"><span class="d">é ajudar a criança a recuperar</span> <span class="f">a</span> <span class="t">calma</span></p></div>
+        <p class="tag">B · karaokê</p>
+      </div>
+      <div class="clip" data-start="5" data-duration="1">
+        <img class="bg" src="assets/q_107.5.jpg" alt="">
+        <div class="bloco" style="top:1240px"><p class="C-w1">recuperar a</p><p class="C-w2">calma</p></div>
+        <p class="tag">C · vazado + cheio</p>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

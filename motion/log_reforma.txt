@@ -1,0 +1,5 @@
+corte_01 58.9s 140 palavras 0 trocas de câmera
+corte_02 46.5s 143 palavras 0 trocas de câmera
+corte_03 64.1s 219 palavras 0 trocas de câmera
+corte_04 54.9s 146 palavras 0 trocas de câmera
+corte_05 57.8s 150 palavras 0 trocas de câmera

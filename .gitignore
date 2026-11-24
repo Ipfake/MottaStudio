@@ -1,0 +1,25 @@
+# Vídeos, áudio e arquivos grandes (fora do Git: limite de 100 MB do GitHub)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.zip
+*.npy
+
+# Dependências e cache
+node_modules/
+__pycache__/
+*.pyc
+
+# Segredos e sistema
+.env
+.env.*
+Thumbs.db
+desktop.ini

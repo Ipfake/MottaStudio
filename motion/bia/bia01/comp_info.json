@@ -1,0 +1,68 @@
+{
+ "gancho_fim": 4.26,
+ "eventos": [
+  [
+   8.74,
+   "frase"
+  ],
+  [
+   28.1,
+   "caixa"
+  ],
+  [
+   64.18,
+   "caixa"
+  ],
+  [
+   97.76,
+   "caixa"
+  ],
+  [
+   13.1,
+   "nome"
+  ],
+  [
+   154.08,
+   "nome"
+  ]
+ ],
+ "broll": [
+  [
+   60.2,
+   63.6,
+   "cheia",
+   "contar_10_pexels_12760968.mp4"
+  ],
+  [
+   75.17,
+   78.37,
+   "janela",
+   "presente_15_pexels_6275144.mp4"
+  ],
+  [
+   92.67,
+   96.07,
+   "cheia",
+   "escute_18_pexels_8343645.mp4"
+  ],
+  [
+   119.11,
+   122.31,
+   "janela",
+   "privacidade_21_pexels_7691961.mp4"
+  ],
+  [
+   134.9,
+   138.9,
+   "cheia",
+   "ajuda_17_pexels_8798799.mp4"
+  ],
+  [
+   147.32,
+   150.92,
+   "cheia",
+   "proteger_20_pexels_32817042.mp4"
+  ]
+ ],
+ "blocos_legenda": 178
+}

@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1350
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Titulo,Impact,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Rotulo,Bahnschrift,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,0,0,7,0,0,0,1
+Style: Texto,Bahnschrift,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:05.00,Rotulo,,0,0,0,,{\an7\pos(60,880)}{\c&H0000DB&}MINISTRAÇÃO
+Dialogue: 0,0:00:00.00,0:00:05.00,Titulo,,0,0,0,,{\an7\pos(56,915)}DEUS TEM UM PLANO\N{\c&H0000DB&}DE REDENÇÃO
+Dialogue: 0,0:00:00.00,0:00:05.00,Rotulo,,0,0,0,,{\an7\pos(60,1180)\c&H0000DB&\bord0\p1}m 0 0 l 110 0 110 10 0 10{\p0}
+Dialogue: 0,0:00:00.00,0:00:05.00,Texto,,0,0,0,,{\an7\pos(60,1215)}{\c&HB4B4B4&}Efésios 1:9-10  ·  Presb. Ronaldo

@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Legenda,Arial Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,8,0,2,70,70,430,1
+Style: Titulo,Arial Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,8,0,8,70,70,230,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Titulo,,0,0,0,,{\fad(250,350)}JESUS ME SUBSTITUIU
+Dialogue: 0,0:00:00.00,0:00:02.00,Legenda,,0,0,0,,{\fad(40,0)}NÓS {\c&H0000E5FF&}LEMBRAMOS{\c&HFFFFFF&} MUITAS COISAS,
+Dialogue: 0,0:00:02.00,0:00:03.01,Legenda,,0,0,0,,{\fad(40,0)}NÃO É {\c&H0000E5FF&}VERDADE?{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.01,0:00:04.15,Legenda,,0,0,0,,{\fad(40,0)}TODO DIA A {\c&H0000E5FF&}GENTE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.15,0:00:05.80,Legenda,,0,0,0,,{\fad(40,0)}LEMBRA DE {\c&H0000E5FF&}ALGUMA{\c&HFFFFFF&} COISA,
+Dialogue: 0,0:00:05.80,0:00:07.30,Legenda,,0,0,0,,{\fad(40,0)}MAS NÓS {\c&H0000E5FF&}LEMBRAMOS{\c&HFFFFFF&} QUE
+Dialogue: 0,0:00:07.30,0:00:09.65,Legenda,,0,0,0,,{\fad(40,0)}O DEUS {\c&H0000E5FF&}TODO-PODEROSO{\c&HFFFFFF&} SE
+Dialogue: 0,0:00:09.65,0:00:12.30,Legenda,,0,0,0,,{\fad(40,0)}{\c&H0000E5FF&}ENCARNOU{\c&HFFFFFF&} E MORREU POR NÓS.
+Dialogue: 0,0:00:12.30,0:00:13.77,Legenda,,0,0,0,,{\fad(40,0)}ISSO {\c&H0000E5FF&}IMPREGNA{\c&HFFFFFF&} SUA MENTE
+Dialogue: 0,0:00:13.77,0:00:14.98,Legenda,,0,0,0,,{\fad(40,0)}QUANDO VOCÊ {\c&H0000E5FF&}ACORDA?{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.98,0:00:16.32,Legenda,,0,0,0,,{\fad(40,0)}ISSO {\c&H0000E5FF&}IMPREGNA{\c&HFFFFFF&} A NOSSA
+Dialogue: 0,0:00:16.32,0:00:17.85,Legenda,,0,0,0,,{\fad(40,0)}MENTE QUANDO NÓS {\c&H0000E5FF&}ANDAMOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.85,0:00:18.30,Legenda,,0,0,0,,{\fad(40,0)}NA RUA?
+Dialogue: 0,0:00:18.30,0:00:21.30,Legenda,,0,0,0,,{\fad(40,0)}{\c&H0000E5FF&}CERTAMENTE{\c&HFFFFFF&} QUE NÃO.
+Dialogue: 0,0:00:21.30,0:00:23.67,Legenda,,0,0,0,,{\fad(40,0)}NÓS NÃO {\c&H0000E5FF&}LEMBRAMOS{\c&HFFFFFF&} DISSO
+Dialogue: 0,0:00:23.67,0:00:26.24,Legenda,,0,0,0,,{\fad(40,0)}{\c&H0000E5FF&}FACILMENTE,{\c&HFFFFFF&} MAS NÓS TEMOS
+Dialogue: 0,0:00:26.24,0:00:28.30,Legenda,,0,0,0,,{\fad(40,0)}QUE TER ISSO EM NÓS.
+Dialogue: 0,0:00:28.30,0:00:30.85,Legenda,,0,0,0,,{\fad(40,0)}SENHOR, TRAGA-ME A {\c&H0000E5FF&}MEMÓRIA{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.85,0:00:32.52,Legenda,,0,0,0,,{\fad(40,0)}ESSA {\c&H0000E5FF&}IMPORTÂNCIA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.52,0:00:34.49,Legenda,,0,0,0,,{\fad(40,0)}O SENHOR SE {\c&H0000E5FF&}ENTREGOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.49,0:00:35.76,Legenda,,0,0,0,,{\fad(40,0)}NO MEU {\c&H0000E5FF&}LUGAR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.76,0:00:38.02,Legenda,,0,0,0,,{\fad(40,0)}O DEUS {\c&H0000E5FF&}ENCARNADO{\c&HFFFFFF&} MORREU
+Dialogue: 0,0:00:38.02,0:00:39.30,Legenda,,0,0,0,,{\fad(40,0)}EM MEU {\c&H0000E5FF&}LUGAR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.30,0:00:42.16,Legenda,,0,0,0,,{\fad(40,0)}JESUS FEZ SE {\c&H0000E5FF&}CAPARAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.16,0:00:44.30,Legenda,,0,0,0,,{\fad(40,0)}EM NOSSO {\c&H0000E5FF&}LUGAR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.30,0:00:46.30,Legenda,,0,0,0,,{\fad(40,0)}ELE FOI AQUELE QUE
+Dialogue: 0,0:00:46.30,0:00:47.86,Legenda,,0,0,0,,{\fad(40,0)}ME {\c&H0000E5FF&}SUBSTITUIU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.86,0:00:49.08,Legenda,,0,0,0,,{\fad(40,0)}FALA {\c&H0000E5FF&}ASSIM:{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.08,0:00:51.30,Legenda,,0,0,0,,{\fad(40,0)}JESUS ME {\c&H0000E5FF&}SUBSTITUIU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.30,0:00:53.30,Legenda,,0,0,0,,{\fad(40,0)}ME {\c&H0000E5FF&}SUBSTITUIU{\c&HFFFFFF&} E EU VIVO.

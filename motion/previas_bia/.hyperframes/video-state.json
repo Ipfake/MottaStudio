@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "historyId": "fd27fa74-a397-41ef-bbe8-0e13cbfec42f",
+  "currentRevision": "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a",
+  "pendingChanges": false,
+  "files": {
+    "assets/Archivo-VF.ttf": {
+      "hash": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\0e\\0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+    },
+    "assets/Outfit-VF.ttf": {
+      "hash": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\fc\\fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/q_30.0.jpg": {
+      "hash": "bbdc73a7921d0aeb377159bf60476f190ec737ecb9041df57e16e4a32ee85f47",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\bb\\bbdc73a7921d0aeb377159bf60476f190ec737ecb9041df57e16e4a32ee85f47"
+    },
+    "assets/q_31.2.jpg": {
+      "hash": "b134e422dcdecd5b49be405ae4208b0a1a156015e2bb108dd08d177b5e3f2ad1",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\b1\\b134e422dcdecd5b49be405ae4208b0a1a156015e2bb108dd08d177b5e3f2ad1"
+    },
+    "assets/q_32.9.jpg": {
+      "hash": "d5632d9dac545748e8ca16c580377752e3581baacd20c960d7b8b00e9c74d677",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\d5\\d5632d9dac545748e8ca16c580377752e3581baacd20c960d7b8b00e9c74d677"
+    },
+    "assets/q_33.55.jpg": {
+      "hash": "5482e59c8120e9851e865556047868906f9f91b566f4fe7928ccae00efbe1ded",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\54\\5482e59c8120e9851e865556047868906f9f91b566f4fe7928ccae00efbe1ded"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "e5a585d39159ccc2751be5601d7ad944517b6fda4f59519f3ad9ff8e3f8a90b7",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\e5\\e5a585d39159ccc2751be5601d7ad944517b6fda4f59519f3ad9ff8e3f8a90b7"
+    },
+    "meta.json": {
+      "hash": "e2a7c3fb36c3ba1a0d01903d408b879a78de0b086a84ff212943b37a28887a12",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\e2\\e2a7c3fb36c3ba1a0d01903d408b879a78de0b086a84ff212943b37a28887a12"
+    },
+    "package.json": {
+      "hash": "33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\33\\33fd37ab2154d4c1e3b8f68b898693fbf60a8e61ec339d732d235ca677ad9525"
+    },
+    "assets/pessoa.png": {
+      "hash": "14b2079ec747c334dcd18659a058454cc9f54cf6aadb5b4d53236fe46af0ee5d",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\14\\14b2079ec747c334dcd18659a058454cc9f54cf6aadb5b4d53236fe46af0ee5d"
+    },
+    "previas_estilo_bia.jpg": {
+      "hash": "f71f7251582388b21e4c388bb61077eb10f613e0bdce3d184f72a644d160c3ef",
+      "content": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\f7\\f71f7251582388b21e4c388bb61077eb10f613e0bdce3d184f72a644d160c3ef"
+    }
+  },
+  "revisions": {
+    "89c487c1-4b50-4084-bf10-0ac2fa05f043": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795101521830,
+      "endedAt": 1795101521850,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\57\\577e98ec0e6b49f817f6797e22577327cd00164f012f30fc7a96b6118ac0b6a9",
+          "after": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\ae\\ae74cad87a49d6c99932b86e618fc53be923d252c97ca2e590f26f7e65fa5c51"
+        },
+        "previas_estilo_bia.jpg": {
+          "before": null,
+          "after": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\83\\838009c93bf052660771e8697f899876a5598718be20ea67245269375ee3ddab"
+        }
+      }
+    },
+    "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795101553519,
+      "endedAt": 1795101553537,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\ae\\ae74cad87a49d6c99932b86e618fc53be923d252c97ca2e590f26f7e65fa5c51",
+          "after": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\e5\\e5a585d39159ccc2751be5601d7ad944517b6fda4f59519f3ad9ff8e3f8a90b7"
+        },
+        "previas_estilo_bia.jpg": {
+          "before": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\83\\838009c93bf052660771e8697f899876a5598718be20ea67245269375ee3ddab",
+          "after": "C:\\Users\\matheus.ferreira\\.cache\\hyperframes\\history\\fd27fa74-a397-41ef-bbe8-0e13cbfec42f\\blobs\\f7\\f71f7251582388b21e4c388bb61077eb10f613e0bdce3d184f72a644d160c3ef"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a",
+      "id": "8a40e4f6-046f-4c61-bfc2-7c59adb53c6a-3"
+    },
+    "revisions": {
+      "89c487c1-4b50-4084-bf10-0ac2fa05f043": [
+        {
+          "scope": "full",
+          "id": "5d54881a-d4c5-4a60-814a-1287eb5d7263-0",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\5949c0a7-8956-4123-9799-8f1d109f6afd\\frame-00-at-1.5s.png",
+          "time": 1.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101531032,
+          "contentHash": "badb23d90e56bd7e680888c22cd74c3a92399ca290e5a656038c78f087918a6a",
+          "revision": "89c487c1-4b50-4084-bf10-0ac2fa05f043",
+          "inputFingerprint": "4e1d5470c2dc0ddcc860c2b0e311c3bc3dba6f3a49ea07a42e10cf7fb25e26b5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5d54881a-d4c5-4a60-814a-1287eb5d7263-1",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\5949c0a7-8956-4123-9799-8f1d109f6afd\\frame-01-at-4.5s.png",
+          "time": 4.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101531033,
+          "contentHash": "97a193a40a9dff25ec238c993e7056d02e3ddc4f341768b5a3d5b39ddeae906c",
+          "revision": "89c487c1-4b50-4084-bf10-0ac2fa05f043",
+          "inputFingerprint": "4e1d5470c2dc0ddcc860c2b0e311c3bc3dba6f3a49ea07a42e10cf7fb25e26b5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5d54881a-d4c5-4a60-814a-1287eb5d7263-2",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\5949c0a7-8956-4123-9799-8f1d109f6afd\\frame-02-at-7.5s.png",
+          "time": 7.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101531034,
+          "contentHash": "b4dd70c8643ae8bbe8db897c549c3ac991dc7bcb4792568f835ea6d7a8194321",
+          "revision": "89c487c1-4b50-4084-bf10-0ac2fa05f043",
+          "inputFingerprint": "4e1d5470c2dc0ddcc860c2b0e311c3bc3dba6f3a49ea07a42e10cf7fb25e26b5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5d54881a-d4c5-4a60-814a-1287eb5d7263-3",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\5949c0a7-8956-4123-9799-8f1d109f6afd\\frame-03-at-8.75s.png",
+          "time": 8.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101531034,
+          "contentHash": "b4dd70c8643ae8bbe8db897c549c3ac991dc7bcb4792568f835ea6d7a8194321",
+          "revision": "89c487c1-4b50-4084-bf10-0ac2fa05f043",
+          "inputFingerprint": "4e1d5470c2dc0ddcc860c2b0e311c3bc3dba6f3a49ea07a42e10cf7fb25e26b5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a": [
+        {
+          "scope": "full",
+          "id": "8a40e4f6-046f-4c61-bfc2-7c59adb53c6a-0",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\360bae7e-85d0-470e-bf01-80d75a546e4c\\frame-00-at-1.5s.png",
+          "time": 1.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101561159,
+          "contentHash": "badb23d90e56bd7e680888c22cd74c3a92399ca290e5a656038c78f087918a6a",
+          "revision": "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a",
+          "inputFingerprint": "7825f42202fff452d988896cf860d38199127271ab787e82b36145255ae79f29",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8a40e4f6-046f-4c61-bfc2-7c59adb53c6a-1",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\360bae7e-85d0-470e-bf01-80d75a546e4c\\frame-01-at-4.5s.png",
+          "time": 4.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101561160,
+          "contentHash": "97a193a40a9dff25ec238c993e7056d02e3ddc4f341768b5a3d5b39ddeae906c",
+          "revision": "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a",
+          "inputFingerprint": "7825f42202fff452d988896cf860d38199127271ab787e82b36145255ae79f29",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8a40e4f6-046f-4c61-bfc2-7c59adb53c6a-2",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\360bae7e-85d0-470e-bf01-80d75a546e4c\\frame-02-at-7.5s.png",
+          "time": 7.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101561160,
+          "contentHash": "8ffef4272618ba1ca34f291890d3b9637ccafb431501719caa7942d5f039b949",
+          "revision": "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a",
+          "inputFingerprint": "7825f42202fff452d988896cf860d38199127271ab787e82b36145255ae79f29",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8a40e4f6-046f-4c61-bfc2-7c59adb53c6a-3",
+          "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\360bae7e-85d0-470e-bf01-80d75a546e4c\\frame-03-at-8.75s.png",
+          "time": 8.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795101561161,
+          "contentHash": "8ffef4272618ba1ca34f291890d3b9637ccafb431501719caa7942d5f039b949",
+          "revision": "9c8b1a20-8af9-47bd-a0a7-bff797e7e40a",
+          "inputFingerprint": "7825f42202fff452d988896cf860d38199127271ab787e82b36145255ae79f29",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "9493cdd4-5549-4e4d-b473-6369d29fc73b-0",
+        "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\2e727f01-2481-49e6-b498-456d9d3175c7\\frame-00-at-1.5s.png",
+        "time": 1.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795101487652,
+        "contentHash": "fc0ad30454afdf0e099266e0e30a3285104cf828f8eabbfa933903d210b027d3",
+        "revision": null,
+        "inputFingerprint": "1ff901f267206a884394997592001cf277667e08e4ef1fa26dedc62f7626bf4e",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "9493cdd4-5549-4e4d-b473-6369d29fc73b-1",
+        "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\2e727f01-2481-49e6-b498-456d9d3175c7\\frame-01-at-4.5s.png",
+        "time": 4.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795101487653,
+        "contentHash": "97a193a40a9dff25ec238c993e7056d02e3ddc4f341768b5a3d5b39ddeae906c",
+        "revision": null,
+        "inputFingerprint": "1ff901f267206a884394997592001cf277667e08e4ef1fa26dedc62f7626bf4e",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "9493cdd4-5549-4e4d-b473-6369d29fc73b-2",
+        "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\2e727f01-2481-49e6-b498-456d9d3175c7\\frame-02-at-7.5s.png",
+        "time": 7.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795101487653,
+        "contentHash": "2fad1d408f21529e1a5e72e46f78d8757ed1fb26f25b17bab44ef31b88a5734b",
+        "revision": null,
+        "inputFingerprint": "1ff901f267206a884394997592001cf277667e08e4ef1fa26dedc62f7626bf4e",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "9493cdd4-5549-4e4d-b473-6369d29fc73b-3",
+        "image": "C:\\Users\\matheus.ferreira\\Documents\\video BMB\\motion\\previas_bia\\.hyperframes\\artifacts\\snapshots\\2e727f01-2481-49e6-b498-456d9d3175c7\\frame-03-at-8.75s.png",
+        "time": 8.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795101487653,
+        "contentHash": "2fad1d408f21529e1a5e72e46f78d8757ed1fb26f25b17bab44ef31b88a5734b",
+        "revision": null,
+        "inputFingerprint": "1ff901f267206a884394997592001cf277667e08e4ef1fa26dedc62f7626bf4e",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

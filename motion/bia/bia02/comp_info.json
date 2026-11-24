@@ -1,0 +1,48 @@
+{
+ "gancho_fim": 8.72,
+ "eventos": [
+  [
+   137.26,
+   "nome"
+  ]
+ ],
+ "broll": [
+  [
+   38.9,
+   42.3,
+   "cheia",
+   "espaço"
+  ],
+  [
+   68.8,
+   72.0,
+   "janela",
+   "espaço"
+  ],
+  [
+   73.3,
+   76.5,
+   "cheia",
+   "espaço"
+  ],
+  [
+   106.4,
+   109.6,
+   "janela",
+   "espaço"
+  ],
+  [
+   117.7,
+   121.2,
+   "cheia",
+   "espaço"
+  ],
+  [
+   134.0,
+   137.0,
+   "cheia",
+   "espaço"
+  ]
+ ],
+ "blocos_legenda": 76
+}
