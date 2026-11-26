@@ -26,6 +26,10 @@ Cortes da mesma série (ex.: cortes 1, 2 e 3 de uma pregação) podem dividir o 
 
 | 23/11 | **(Bia)** "Crise de birra intensa" (bia02) | **Karaokê nas cores da Bia**: frase de 1 linha em creme 42%, palavra falada acende; palavras-tema coral com sublinhado; gancho só texto ("a forma como você reage" fino + "FAZ TODA A DIFERENÇA" Archivo coral) | Igual à v3 do bia01: tela dividida com espaço de B-roll vazio no topo, close com zoom 1,0/1,12, cor escura dessaturada fria, fusão na retomada, **sem trilha** (só a voz), 6 espaços de B-roll + o do gancho, sem cartão final |
 
+| 26/11 | **(SMV)** Institucional "novo ciclo" (Experience + Open), animação 2D v1 | **Palavra a palavra subindo** (Outfit 600 56 px, embaixo), palavra-chave em **degradê das cores do símbolo** (verde→lima→laranja→vermelho); títulos Archivo 900 com degradê ou letra a letra colorida | **Animação vetorial 2D** (sem filmagem): personagens fictícios (instrutora, aluno) + mascote triângulo; cenários desenhados; câmera lenta contínua em cada plano, fusão de 0,4 s entre planos; sem trilha ainda (narração não gravada) |
+
+| 26/11 | **(SMV)** Institucional "novo ciclo", animação 2D **v2 (1920x1080)** | Igual à v1 (palavra a palavra com desfoque, palavra-chave em degradê) | Igual à v1 + personagens articulados, mascote com estica-e-amassa, paralaxe com fundo desfocado, **cortina com as cores do símbolo / chicote / flash / zoom** entre planos, títulos letra a letra, impactos com tremida, granulado |
+
 > **Bia (23/11):** karaokê + gancho só texto acabaram de sair. No próximo vídeo dela, variar de novo (ex.: opção A vermelho com brilho ou C vazado + cheio das prévias de 23/11).
 > **Bia:** cliente à parte. No próximo vídeo dela, variar o tratamento das palavras-tema (opção A vermelho com brilho ou C) e o gancho; a caixa coral e a legenda marca-texto acabaram de ser usadas. O Matheus gostou de legenda dinâmica ("igual aos cortes da Livres") e baixa (longe do queixo).
 > **Atenção:** documentário + karaokê acabou de ser usado (cortes 2 e 3 do Otho). Não repetir no próximo vídeo novo.
